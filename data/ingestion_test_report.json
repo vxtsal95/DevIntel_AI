@@ -1,0 +1,10 @@
+{
+    "test": "Repeatable ingestion",
+    "status": "PASS",
+    "document_count": 12,
+    "chunks_120": 747,
+    "chunks_220": 375,
+    "duplicate_documents": 0,
+    "duplicate_chunks": 0,
+    "execution_time_seconds": 326.03
+}

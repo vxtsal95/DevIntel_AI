@@ -1,0 +1,42 @@
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Large AI models
+models/
+*.gguf
+*.onnx
+*.safetensors
+
+# Generated databases and cache
+data/chroma/
+data/html_cache/
+data/cache.sqlite
+data/cache.sqlite-shm
+data/cache.sqlite-wal
+
+# Backup files
+backup/
+*.zip
+*.rar
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

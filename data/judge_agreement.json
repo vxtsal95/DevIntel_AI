@@ -1,0 +1,18 @@
+{
+  "faithfulness": {
+    "paired_count": 0,
+    "agreement": null
+  },
+  "relevance": {
+    "paired_count": 0,
+    "agreement": null
+  },
+  "hallucination": {
+    "paired_count": 0,
+    "agreement": null
+  },
+  "citation_correctness": {
+    "paired_count": 0,
+    "agreement": null
+  }
+}

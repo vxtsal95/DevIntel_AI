@@ -1,0 +1,12 @@
+streamlit
+fastapi
+uvicorn
+requests
+beautifulsoup4
+sentence-transformers
+chromadb
+rank-bm25
+scikit-learn
+numpy
+joblib
+pytest

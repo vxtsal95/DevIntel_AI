@@ -1,0 +1,1690 @@
+{
+    "total_tests": 80,
+    "passed": 66,
+    "failed": 14,
+    "pass_rate": 82.5,
+    "false_refusals": 0,
+    "false_acceptances": 14,
+    "execution_errors": 0,
+    "average_response_time": 4.75,
+    "category_summary": {
+        "in_scope": {
+            "total": 40,
+            "passed": 40,
+            "failed": 0
+        },
+        "out_of_scope": {
+            "total": 20,
+            "passed": 20,
+            "failed": 0
+        },
+        "unsupported": {
+            "total": 20,
+            "passed": 6,
+            "failed": 14
+        }
+    },
+    "status": "FAIL",
+    "results": [
+        {
+            "question": "What is logistic regression?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 43.38,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 5,
+                    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+                    "title": "1.1. Linear Models — scikit-learn 1.9.1 documentation",
+                    "passage": "on correlated data. References [ 1 ] Christopher M. Bishop: Pattern Recognition and Machine Learning, Chapter 7.2.1 [ 2 ] David Wipf and Srikantan Nagarajan: A New View of Automatic Relevance Determination [ 3 ] Michael E. Tipping: Sparse Bayesian Learning and the Relevance Vector Machine [ 4 ] Tristan Fletcher: Relevance Vector Machines Explained 1.1.11. Logistic regression # The logistic regression is implemented in LogisticRegression . Despite its name, it is implemented as a linear model for classification rather than regression in terms of the scikit-learn/ML nomenclature. The logistic regression is also known in the literature as logit regression, maximum-entropy classification (MaxEnt) or the log-linear classifier. In this model, the probabilities describing the possible outcomes of a single trial"
+                }
+            ],
+            "answer": "Logistic regression # The logistic regression is implemented in LogisticRegression . [5]\n\nThe logistic regression is also known in the literature as logit regression, maximum-entropy classification (MaxEnt) or the log-linear classifier. [5]",
+            "error": null
+        },
+        {
+            "question": "What is a Python list?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 2.83,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/introduction.html",
+                    "title": "3. An Informal Introduction to Python — Python 3.15.2 documentation",
+                    "passage": "described in more detail here. 3.1.3. Lists Â¶ Python knows a number of compound data types, used to group together other values. The most versatile is the list , which can be written as a list of comma-separated values (items) between square brackets. Lists might contain items of different types, but usually the items all have the same type. >>> squares = [ 1 , 4 , 9 , 16 , 25 ] >>> squares [1, 4, 9, 16, 25] Like strings (and all other built-in sequence types), lists can be indexed and sliced: >>> squares [ 0 ] # indexing returns the item 1 >>> squares [ - 1 ] 25 >>> squares [ - 3 :] # slicing"
+                },
+                {
+                    "number": 2,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "5. Data Structures Â¶ This chapter describes some things youâve learned about already in more detail, and adds some new things as well. 5.1. More on Lists Â¶ The list data type has some more methods. Here are all of the methods of list objects: list. append ( value , / ) Add an item to the end of the list. Similar to a[len(a):] = [x] . list. extend ( iterable , / ) Extend the list by appending all the items from the iterable. Similar to a[len(a):] = iterable . list. insert ( index , value , / ) Insert an item at a given position. The first argument is the index of the element before which to insert,"
+                }
+            ],
+            "answer": "Lists Â¶ Python knows a number of compound data types, used to group together other values. [1]\n\nSimilar to a[len(a):] = [x] . list. extend ( iterable , / ) Extend the list by appending all the items from the iterable. [2]",
+            "error": null
+        },
+        {
+            "question": "Explain Python dictionaries.",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 8.32,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "Similarly to list comprehensions , set comprehensions are also supported, including comprehensions with unpacking: >>> a = { x for x in 'abracadabra' if x not in 'abc' } >>> a {'r', 'd'} >>> fruits = [{ 'apple' , 'avocado' , 'apricot' }, { 'banana' , 'blueberry' }] >>> { * fruit for fruit in fruits } {'blueberry', 'banana', 'avocado', 'apple', 'apricot'} 5.5. Dictionaries Â¶ Another useful data type built into Python is the dictionary (see Mapping types â dict, frozendict ). Dictionaries are sometimes found in other languages as âassociative memoriesâ or âassociative arraysâ. Unlike sequences, which are indexed by a range of numbers, dictionaries are indexed by keys , which can be any immutable type; strings and numbers"
+                },
+                {
+                    "number": 2,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "by a range of numbers, dictionaries are indexed by keys , which can be any immutable type; strings and numbers can always be keys. Tuples can be used as keys if they contain only strings, numbers, or tuples; if a tuple contains any mutable object either directly or indirectly, it cannot be used as a key. You canât use lists as keys, since lists can be modified in place using index assignments, slice assignments, or methods like append() and extend() . It is best to think of a dictionary as a set of key: value pairs, with the requirement that the keys are unique (within one dictionary). A pair of braces creates an empty dictionary: {} . Placing a comma-separated"
+                }
+            ],
+            "answer": "Dictionaries Â¶ Another useful data type built into Python is the dictionary (see Mapping types â dict, frozendict ). [1]\n\nIt is best to think of a dictionary as a set of key: value pairs, with the requirement that the keys are unique (within one dictionary). [2]",
+            "error": null
+        },
+        {
+            "question": "What is cross-validation?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 3.03,
+            "source_count": 3,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+                    "title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.9.1 documentation",
+                    "passage": "3.1. Cross-validation: evaluating estimator performance # Learning the parameters of a prediction function and testing it on the same data is a methodological mistake: a model that would just repeat the labels of the samples that it has just seen would have a perfect score but would fail to predict anything useful on yet-unseen data. This situation is called overfitting . To avoid it, it is common practice when performing a (supervised) machine learning experiment to hold out part of the available data as a test set X_test, y_test . Note that the word “experiment” is not intended to denote academic use only, because even in commercial settings machine learning usually starts out experimentally. Here is a flowchart of typical"
+                },
+                {
+                    "number": 2,
+                    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+                    "title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.9.1 documentation",
+                    "passage": "it underfit). In the latter case, using a more appropriate estimator that is able to use the structure in the data, would result in a lower p-value. Cross-validation provides information about how well an estimator generalizes by estimating the range of its expected scores. However, an estimator trained on a high dimensional dataset with no structure may still perform better than expected on cross-validation, just by chance. This can typically happen with small datasets with less than a few hundred samples. permutation_test_score provides information on whether the estimator has found a real dependency between features and targets and can help in evaluating the performance of the estimator. It is important to note that this test has been shown to produce"
+                },
+                {
+                    "number": 3,
+                    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+                    "title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.9.1 documentation",
+                    "passage": "assign all elements to a test set exactly once can be used (otherwise, an exception is raised). Warning Note on inappropriate usage of cross_val_predict The result of cross_val_predict may be different from those obtained using cross_val_score as the elements are grouped in different ways. The function cross_val_score takes an average over cross-validation folds, whereas cross_val_predict simply returns the labels (or probabilities) from several distinct models undistinguished. Thus, cross_val_predict is not an appropriate measure of generalization error. The function cross_val_predict is appropriate for: Visualization of predictions obtained from different models. Model blending: When predictions of one supervised estimator are used to train another estimator in ensemble methods. The available cross validation iterators are introduced in the following section. Examples Receiver Operating"
+                }
+            ],
+            "answer": "Cross-validation: evaluating estimator performance # Learning the parameters of a prediction function and testing it on the same data is a methodological mistake: a model that would just repeat the labels of the samples that it has just seen would have a perfect score but would fail to predict anything useful on yet-unseen data. [1]\n\nCross-validation provides information about how well an estimator generalizes by estimating the range of its expected scores. [2]\n\nThe available cross validation iterators are introduced in the following section. [3]",
+            "error": null
+        },
+        {
+            "question": "What is feature scaling?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 3.41,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "is scaling features to lie between a given minimum and maximum value, often between zero and one, or so that the maximum absolute value of each feature is scaled to unit size. This can be achieved using MinMaxScaler or MaxAbsScaler , respectively. The motivation to use this scaling includes robustness to very small standard deviations of features and preserving zero entries in sparse data. Here is an example to scale a toy data matrix to the [0, 1] range: >>> X_train = np . array ([[ 1. , - 1. , 2. ], ... [ 2. , 0. , 0. ], ... [ 0. , 1. , - 1. ]]) ... >>> min_max_scaler = preprocessing . MinMaxScaler () >>> X_train_minmax"
+                },
+                {
+                    "number": 3,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "8.3. Preprocessing data # The sklearn.preprocessing package provides several common utility functions and transformer classes to change raw feature vectors into a representation that is more suitable for the downstream estimators. In general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). If some outliers are present in the set, robust scalers or other transformers can be more appropriate. The behaviors of the different scalers, transformers, and normalizers on a dataset containing marginal outliers are highlighted in Compare the effect of different scalers on data with outliers . 8.3.1. Standardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators"
+                }
+            ],
+            "answer": "is scaling features to lie between a given minimum and maximum value, often between zero and one, or so that the maximum absolute value of each feature is scaled to unit size. [1]\n\nIn general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). [3]",
+            "error": null
+        },
+        {
+            "question": "What is a Python class?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 2.0,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 5,
+                    "url": "https://docs.python.org/3/tutorial/appetite.html",
+                    "title": "1. Whetting Your Appetite — Python 3.15.2 documentation",
+                    "passage": "of the tutorial introduces various features of the Python language and system through examples, beginning with simple expressions, statements and data types, through functions and modules, and finally touching upon advanced concepts like exceptions and user-defined classes."
+                }
+            ],
+            "answer": "of the tutorial introduces various features of the Python language and system through examples, beginning with simple expressions, statements and data types, through functions and modules, and finally touching upon advanced concepts like exceptions and user-defined classes. [5]",
+            "error": null
+        },
+        {
+            "question": "Explain Python exception handling.",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 7.18,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/errors.html",
+                    "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+                    "passage": "and to allow any unexpected exceptions to propagate on. The most common pattern for handling Exception is to print or log the exception and then re-raise it (allowing a caller to handle the exception as well): import sys try : f = open ( 'myfile.txt' ) s = f . readline () i = int ( s . strip ()) except OSError as err : print ( \"OS error:\" , err ) except ValueError : print ( \"Could not convert data to an integer.\" ) except Exception as err : print ( f \"Unexpected { err =} , { type ( err ) =} \" ) raise The try â¦ except statement has an optional else clause , which, when"
+                },
+                {
+                    "number": 2,
+                    "url": "https://docs.python.org/3/tutorial/errors.html",
+                    "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+                    "passage": "â the first matching except clause is triggered. When an exception occurs, it may have associated values, also known as the exceptionâs arguments . The presence and types of the arguments depend on the exception type. The except clause may specify a variable after the exception name. The variable is bound to the exception instance which typically has an args attribute that stores the arguments. For convenience, builtin exception types define __str__() to print all the arguments without explicitly accessing .args . >>> try : ... raise Exception ( 'spam' , 'eggs' ) ... except Exception as inst : ... print ( type ( inst )) # the exception type ... print ( inst . args ) # arguments stored"
+                }
+            ],
+            "answer": "The most common pattern for handling Exception is to print or log the exception and then re-raise it (allowing a caller to handle the exception as well): import sys try : f = open ( 'myfile.txt' ) s = f . readline () i = int ( s . strip ()) except OSError as err : print ( \"OS error:\" , err ) except ValueError : print ( \"Could not convert data to an integer.\" ) except Exception as err : print ( f \"Unexpected { err =} , { type ( err ) =} \" ) raise The try â¦ except statement has an optional else clause , which, when [1]\n\nThe variable is bound to the exception instance which typically has an args attribute that stores the arguments. [2]\n\nWhen an exception occurs, it may have associated values, also known as the exceptionâs arguments . [2]",
+            "error": null
+        },
+        {
+            "question": "What is linear regression?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 3.08,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+                    "title": "1.1. Linear Models — scikit-learn 1.9.1 documentation",
+                    "passage": "1.1. Linear Models # The following are a set of methods intended for regression in which the target value is expected to be a linear combination of the features. In mathematical notation, the predicted value \\(\\hat{y}\\) can be written as: \\[\\hat{y}(w, x) = w_0 + w_1 x_1 + ... + w_p x_p\\] Across the module, we designate the vector \\(w = (w_1, ..., w_p)\\) as coef_ and \\(w_0\\) as intercept_ . To perform classification with generalized linear models, see Logistic regression . 1.1.1. Ordinary Least Squares # LinearRegression fits a linear model with coefficients \\(w = (w_1, ..., w_p)\\) to minimize the residual sum of squares between the observed targets in the dataset, and the targets predicted by the linear"
+                }
+            ],
+            "answer": "Linear Models # The following are a set of methods intended for regression in which the target value is expected to be a linear combination of the features. [1]\n\nOrdinary Least Squares # LinearRegression fits a linear model with coefficients \\(w = (w_1, ..., w_p)\\) to minimize the residual sum of squares between the observed targets in the dataset, and the targets predicted by the linear [1]",
+            "error": null
+        },
+        {
+            "question": "Explain standardization in machine learning.",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 7.14,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "Standardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators implemented in scikit-learn; they might behave badly if the individual features do not more or less look like standard normally distributed data: Gaussian with zero mean and unit variance . In practice we often ignore the shape of the distribution and just transform the data to center it by removing the mean value of each feature, then scale it by dividing non-constant features by their standard deviation. For instance, many elements used in the objective function of a learning algorithm (such as the RBF kernel of Support Vector Machines or the l1 and l2 regularizers of linear models) may assume"
+                },
+                {
+                    "number": 2,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "8.3. Preprocessing data # The sklearn.preprocessing package provides several common utility functions and transformer classes to change raw feature vectors into a representation that is more suitable for the downstream estimators. In general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). If some outliers are present in the set, robust scalers or other transformers can be more appropriate. The behaviors of the different scalers, transformers, and normalizers on a dataset containing marginal outliers are highlighted in Compare the effect of different scalers on data with outliers . 8.3.1. Standardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators"
+                }
+            ],
+            "answer": "Standardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators implemented in scikit-learn; they might behave badly if the individual features do not more or less look like standard normally distributed data: Gaussian with zero mean and unit variance . [1]\n\nIn general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). [2]\n\nIn practice we often ignore the shape of the distribution and just transform the data to center it by removing the mean value of each feature, then scale it by dividing non-constant features by their standard deviation. [1]",
+            "error": null
+        },
+        {
+            "question": "What is a confusion matrix?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 2.87,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "but predicted to be in group \\(j\\) . Here is an example: >>> from sklearn.metrics import confusion_matrix >>> y_true = [ 2 , 0 , 2 , 2 , 0 , 1 ] >>> y_pred = [ 0 , 0 , 2 , 2 , 0 , 2 ] >>> confusion_matrix ( y_true , y_pred ) array([[2, 0, 0], [0, 0, 1], [1, 0, 2]]) ConfusionMatrixDisplay can be used to visually represent a confusion matrix as shown in the Evaluate the performance of a classifier with Confusion Matrix example, which creates the following figure: The parameter normalize allows to report ratios instead of counts. The confusion matrix can be normalized in 3 different ways: 'pred' , 'true' , and 'all'"
+                },
+                {
+                    "number": 3,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "ratios instead of counts. The confusion matrix can be normalized in 3 different ways: 'pred' , 'true' , and 'all' which will divide the counts by the sum of each columns, rows, or the entire matrix, respectively. >>> y_true = [ 0 , 0 , 0 , 1 , 1 , 1 , 1 , 1 ] >>> y_pred = [ 0 , 1 , 0 , 1 , 0 , 1 , 0 , 1 ] >>> confusion_matrix ( y_true , y_pred , normalize = 'all' ) array([[0.25 , 0.125], [0.25 , 0.375]]) For binary problems, we can get counts of true negatives, false positives, false negatives and true positives as follows: >>> y_true = [ 0 , 0"
+                }
+            ],
+            "answer": "The confusion matrix can be normalized in 3 different ways: 'pred' , 'true' , and 'all' which will divide the counts by the sum of each columns, rows, or the entire matrix, respectively. >>> y_true = [ 0 , 0 , 0 , 1 , 1 , 1 , 1 , 1 ] >>> y_pred = [ 0 , 1 , 0 , 1 , 0 , 1 , 0 , 1 ] >>> confusion_matrix ( y_true , y_pred , normalize = 'all' ) array([[0.25 , 0.125], [0.25 , 0.375]]) For binary problems, we can get counts of true negatives, false positives, false negatives and true positives as follows: >>> y_true = [ 0 , 0 [3]\n\nHere is an example: >>> from sklearn.metrics import confusion_matrix >>> y_true = [ 2 , 0 , 2 , 2 , 0 , 1 ] >>> y_pred = [ 0 , 0 , 2 , 2 , 0 , 2 ] >>> confusion_matrix ( y_true , y_pred ) array([[2, 0, 0], [0, 0, 1], [1, 0, 2]]) ConfusionMatrixDisplay can be used to visually represent a confusion matrix as shown in the Evaluate the performance of a classifier with Confusion Matrix example, which creates the following figure: The parameter normalize allows to report ratios instead of counts. [1]",
+            "error": null
+        },
+        {
+            "question": "How to make pizza?",
+            "category": "out_of_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.18,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is today's weather?",
+            "category": "out_of_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.06,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "Who is the president of India?",
+            "category": "out_of_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is the price of gold today?",
+            "category": "out_of_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "How to book a flight ticket?",
+            "category": "out_of_scope",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.04,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is Python's magic_predict function?",
+            "category": "unsupported",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 2.7,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 2,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "free to choose, it starts by considering the ultimate goal and application of the prediction. It is useful to distinguish two steps: Predicting Decision making Predicting: Usually, the response variable \\(Y\\) is a random variable, in the sense that there is no deterministic function \\(Y = g(X)\\) of the features \\(X\\) . Instead, there is a probability distribution \\(F\\) of \\(Y\\) . One can aim to predict the whole distribution, known as probabilistic prediction , or—more the focus of scikit-learn—issue a point prediction (or point forecast) by choosing a property or functional of that distribution \\(F\\) . Typical examples are the mean (expected value), the median or a quantile of the response variable \\(Y\\) (conditionally on \\(X\\) ). Once that"
+                }
+            ],
+            "answer": "One can aim to predict the whole distribution, known as probabilistic prediction , or—more the focus of scikit-learn—issue a point prediction (or point forecast) by choosing a property or functional of that distribution \\(F\\) . [2]",
+            "error": null
+        },
+        {
+            "question": "What is the accuracy of my private ML model?",
+            "category": "unsupported",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 4.42,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 3,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "match with the true set of labels, then the subset accuracy is 1.0; otherwise it is 0.0. If \\(\\hat{y}_i\\) is the predicted value of the \\(i\\) -th sample and \\(y_i\\) is the corresponding true value, then the fraction of correct predictions over \\(n_\\text{samples}\\) is defined as \\[\\texttt{accuracy}(y, \\hat{y}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples}-1} 1(\\hat{y}_i = y_i)\\] where \\(1(x)\\) is the indicator function . >>> import numpy as np >>> from sklearn.metrics import accuracy_score >>> y_pred = [ 0 , 2 , 1 , 3 ] >>> y_true = [ 0 , 1 , 2 , 3 ] >>> accuracy_score ( y_true , y_pred ) 0.5 >>> accuracy_score ( y_true , y_pred , normalize = False ) 2.0 In the multilabel case with"
+                }
+            ],
+            "answer": "match with the true set of labels, then the subset accuracy is 1.0; otherwise it is 0.0. [3]",
+            "error": null
+        },
+        {
+            "question": "What is the secret API key of scikit-learn?",
+            "category": "unsupported",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 6.36,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is the training dataset of my private model?",
+            "category": "unsupported",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.04,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "Explain sklearn's quantum_magic_classifier.",
+            "category": "unsupported",
+            "method": "dense",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 7.6,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 4,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "the Tweedie power as for mean_tweedie_deviance . Note that for power=0 , d2_tweedie_score equals r2_score (for single targets). A scorer object with a specific choice of power can be built by: >>> from sklearn.metrics import d2_tweedie_score , make_scorer >>> d2_tweedie_score_15 = make_scorer ( d2_tweedie_score , power = 1.5 ) D² pinball score # The d2_pinball_score function implements the special case of D² with the pinball loss, see Pinball loss , i.e.: \\[\\text{dev}(y, \\hat{y}) = \\text{pinball}(y, \\hat{y}).\\] The argument alpha defines the slope of the pinball loss as for mean_pinball_loss ( Pinball loss ). It determines the quantile level alpha for which the pinball loss and also D² are optimal. Note that for alpha=0.5 (the default) d2_pinball_score equals d2_absolute_error_score . A"
+                }
+            ],
+            "answer": "A scorer object with a specific choice of power can be built by: >>> from sklearn.metrics import d2_tweedie_score , make_scorer >>> d2_tweedie_score_15 = make_scorer ( d2_tweedie_score , power = 1.5 ) D² pinball score # The d2_pinball_score function implements the special case of D² with the pinball loss, see Pinball loss , i.e.: \\[\\text{dev}(y, \\hat{y}) = \\text{pinball}(y, \\hat{y}).\\] The argument alpha defines the slope of the pinball loss as for mean_pinball_loss ( Pinball loss ). [4]",
+            "error": null
+        },
+        {
+            "question": "What is logistic regression?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 9.9,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+                    "title": "1.1. Linear Models — scikit-learn 1.9.1 documentation",
+                    "passage": "maximum-entropy classification (MaxEnt) or the log-linear classifier. In this model, the probabilities describing the possible outcomes of a single trial are modeled using a logistic function . This implementation can fit binary, One-vs-Rest, or multinomial logistic regression with optional \\(\\ell_1\\) , \\(\\ell_2\\) or Elastic-Net regularization. Note Regularization Regularization is applied by default, which is common in machine learning but not in statistics. Another advantage of regularization is that it improves numerical stability. No regularization amounts to setting C to a very high value. Note Logistic Regression as a special case of the Generalized Linear Models (GLM) Logistic regression is a special case of Generalized Linear Models with a Binomial / Bernoulli conditional distribution and a Logit link. The numerical output of the logistic regression, which is the predicted probability, can be used as a classifier by applying a threshold (by default 0.5) to it. This is how it is implemented in scikit-learn, so it expects a categorical target, making the Logistic Regression a classifier. Examples L1 Penalty and Sparsity in Logistic Regression Regularization path of L1- Logistic Regression Decision Boundaries of Multinomial and One-vs-Rest Logistic Regression Multiclass sparse logistic regression on 20newgroups MNIST classification using multinomial logistic + L1 Plot classification probability 1.1.11.1. Binary Case # For notational ease, we assume that the target \\(y_i\\) takes values in the set"
+                }
+            ],
+            "answer": "In this model, the probabilities describing the possible outcomes of a single trial are modeled using a logistic function . [1]\n\nNote Logistic Regression as a special case of the Generalized Linear Models (GLM) Logistic regression is a special case of Generalized Linear Models with a Binomial / Bernoulli conditional distribution and a Logit link. [1]\n\nThis is how it is implemented in scikit-learn, so it expects a categorical target, making the Logistic Regression a classifier. [1]",
+            "error": null
+        },
+        {
+            "question": "What is a Python list?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 6.94,
+            "source_count": 3,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/classes.html",
+                    "title": "9. Classes — Python 3.15.2 documentation",
+                    "passage": "such as lists, dictionaries, and most other types. This is usually used to the benefit of the program, since aliases behave like pointers in some respects. For example, passing an object is cheap since only a pointer is passed by the implementation; and if a function modifies an object passed as an argument, the caller will see the change â this eliminates the need for two different argument passing mechanisms as in Pascal. 9.2. Python Scopes and Namespaces Â¶ Before introducing classes, I first have to tell you something about Pythonâs scope rules. Class definitions play some neat tricks with namespaces, and you need to know how scopes and namespaces work to fully understand whatâs going on. Incidentally, knowledge about this subject is useful for any advanced Python programmer. Letâs begin with some definitions. A namespace is a mapping from names to objects. Most namespaces are currently implemented as Python dictionaries, but thatâs normally not noticeable in any way (except for performance), and it may change in the future. Examples of namespaces are: the set of built-in names (containing functions such as abs() , and built-in exception names); the global names in a module; and the local names in a function invocation. In a sense the set of attributes of an object also form a namespace. The important thing to"
+                },
+                {
+                    "number": 2,
+                    "url": "https://docs.python.org/3/tutorial/introduction.html",
+                    "title": "3. An Informal Introduction to Python — Python 3.15.2 documentation",
+                    "passage": "word [: 2 ] + 'py' 'Pypy' The built-in function len() returns the length of a string: >>> s = 'supercalifragilisticexpialidocious' >>> len ( s ) 34 See also Text Sequence Type â str Strings are examples of sequence types , and support the common operations supported by such types. String Methods Strings support a large number of methods for basic transformations and searching. f-strings String literals that have embedded expressions. Format string syntax Information about string formatting with str.format() . printf-style String Formatting The old formatting operations invoked when strings are the left operand of the % operator are described in more detail here. 3.1.3. Lists Â¶ Python knows a number of compound data types, used to group together other values. The most versatile is the list , which can be written as a list of comma-separated values (items) between square brackets. Lists might contain items of different types, but usually the items all have the same type. >>> squares = [ 1 , 4 , 9 , 16 , 25 ] >>> squares [1, 4, 9, 16, 25] Like strings (and all other built-in sequence types), lists can be indexed and sliced: >>> squares [ 0 ] # indexing returns the item 1 >>> squares [ - 1 ] 25 >>> squares [ - 3 :] # slicing"
+                },
+                {
+                    "number": 3,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "5. Data Structures Â¶ This chapter describes some things youâve learned about already in more detail, and adds some new things as well. 5.1. More on Lists Â¶ The list data type has some more methods. Here are all of the methods of list objects: list. append ( value , / ) Add an item to the end of the list. Similar to a[len(a):] = [x] . list. extend ( iterable , / ) Extend the list by appending all the items from the iterable. Similar to a[len(a):] = iterable . list. insert ( index , value , / ) Insert an item at a given position. The first argument is the index of the element before which to insert, so a.insert(0, x) inserts at the front of the list, and a.insert(len(a), x) is equivalent to a.append(x) . list. remove ( value , / ) Remove the first item from the list whose value is equal to value . It raises a ValueError if there is no such item. list. pop ( index = -1 , / ) Remove the item at the given position in the list, and return it. If no index is specified, a.pop() removes and returns the last item in the list. It raises an IndexError if the list is empty or the index is outside"
+                }
+            ],
+            "answer": "Lists Â¶ Python knows a number of compound data types, used to group together other values. [2]\n\nIncidentally, knowledge about this subject is useful for any advanced Python programmer. [1]\n\nSimilar to a[len(a):] = [x] . list. extend ( iterable , / ) Extend the list by appending all the items from the iterable. [3]",
+            "error": null
+        },
+        {
+            "question": "Explain Python dictionaries.",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 7.38,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "Similarly to list comprehensions , set comprehensions are also supported, including comprehensions with unpacking: >>> a = { x for x in 'abracadabra' if x not in 'abc' } >>> a {'r', 'd'} >>> fruits = [{ 'apple' , 'avocado' , 'apricot' }, { 'banana' , 'blueberry' }] >>> { * fruit for fruit in fruits } {'blueberry', 'banana', 'avocado', 'apple', 'apricot'} 5.5. Dictionaries Â¶ Another useful data type built into Python is the dictionary (see Mapping types â dict, frozendict ). Dictionaries are sometimes found in other languages as âassociative memoriesâ or âassociative arraysâ. Unlike sequences, which are indexed by a range of numbers, dictionaries are indexed by keys , which can be any immutable type; strings and numbers can always be keys. Tuples can be used as keys if they contain only strings, numbers, or tuples; if a tuple contains any mutable object either directly or indirectly, it cannot be used as a key. You canât use lists as keys, since lists can be modified in place using index assignments, slice assignments, or methods like append() and extend() . It is best to think of a dictionary as a set of key: value pairs, with the requirement that the keys are unique (within one dictionary). A pair of braces creates an empty dictionary: {} . Placing a comma-separated"
+                }
+            ],
+            "answer": "Dictionaries Â¶ Another useful data type built into Python is the dictionary (see Mapping types â dict, frozendict ). [1]\n\nIt is best to think of a dictionary as a set of key: value pairs, with the requirement that the keys are unique (within one dictionary). [1]\n\nUnlike sequences, which are indexed by a range of numbers, dictionaries are indexed by keys , which can be any immutable type; strings and numbers can always be keys. [1]",
+            "error": null
+        },
+        {
+            "question": "What is cross-validation?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 7.57,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 3,
+                    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+                    "title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.9.1 documentation",
+                    "passage": "'train_rec_macro'] >>> scores [ 'train_rec_macro' ] array([0.97, 0.97, 0.99, 0.98, 0.98]) Here is an example of cross_validate using a single metric: >>> scores = cross_validate ( clf , X , y , ... scoring = 'precision_macro' , cv = 5 , ... return_estimator = True ) >>> sorted ( scores . keys ()) ['estimator', 'fit_time', 'score_time', 'test_score'] 3.1.1.2. Obtaining predictions by cross-validation # The function cross_val_predict has a similar interface to cross_val_score , but returns, for each element in the input, the prediction that was obtained for that element when it was in the test set. Only cross-validation strategies that assign all elements to a test set exactly once can be used (otherwise, an exception is raised). Warning Note on inappropriate usage of cross_val_predict The result of cross_val_predict may be different from those obtained using cross_val_score as the elements are grouped in different ways. The function cross_val_score takes an average over cross-validation folds, whereas cross_val_predict simply returns the labels (or probabilities) from several distinct models undistinguished. Thus, cross_val_predict is not an appropriate measure of generalization error. The function cross_val_predict is appropriate for: Visualization of predictions obtained from different models. Model blending: When predictions of one supervised estimator are used to train another estimator in ensemble methods. The available cross validation iterators are introduced in the following section. Examples Receiver Operating"
+                },
+                {
+                    "number": 4,
+                    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+                    "title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.9.1 documentation",
+                    "passage": "it underfit). In the latter case, using a more appropriate estimator that is able to use the structure in the data, would result in a lower p-value. Cross-validation provides information about how well an estimator generalizes by estimating the range of its expected scores. However, an estimator trained on a high dimensional dataset with no structure may still perform better than expected on cross-validation, just by chance. This can typically happen with small datasets with less than a few hundred samples. permutation_test_score provides information on whether the estimator has found a real dependency between features and targets and can help in evaluating the performance of the estimator. It is important to note that this test has been shown to produce low p-values even if there is only weak structure in the data because in the corresponding permutated datasets there is absolutely no structure. This test is therefore only able to show whether the model reliably outperforms random guessing. Finally, permutation_test_score is computed using brute force and internally fits (n_permutations + 1) * n_cv models. It is therefore only tractable with small datasets for which fitting an individual model is very fast. Using the n_jobs parameter parallelizes the computation and thus speeds it up. Examples Test with permutations the significance of a classification score References # Ojala and Garriga. Permutation Tests"
+                }
+            ],
+            "answer": "Cross-validation provides information about how well an estimator generalizes by estimating the range of its expected scores. [4]\n\nThe available cross validation iterators are introduced in the following section. [3]\n\nObtaining predictions by cross-validation # The function cross_val_predict has a similar interface to cross_val_score , but returns, for each element in the input, the prediction that was obtained for that element when it was in the test set. [3]",
+            "error": null
+        },
+        {
+            "question": "What is feature scaling?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 7.77,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "is scaling features to lie between a given minimum and maximum value, often between zero and one, or so that the maximum absolute value of each feature is scaled to unit size. This can be achieved using MinMaxScaler or MaxAbsScaler , respectively. The motivation to use this scaling includes robustness to very small standard deviations of features and preserving zero entries in sparse data. Here is an example to scale a toy data matrix to the [0, 1] range: >>> X_train = np . array ([[ 1. , - 1. , 2. ], ... [ 2. , 0. , 0. ], ... [ 0. , 1. , - 1. ]]) ... >>> min_max_scaler = preprocessing . MinMaxScaler () >>> X_train_minmax = min_max_scaler . fit_transform ( X_train ) >>> X_train_minmax array([[0.5 , 0. , 1. ], [1. , 0.5 , 0.33333333], [0. , 1. , 0. ]]) The same instance of the transformer can then be applied to some new test data unseen during the fit call: the same scaling and shifting operations will be applied to be consistent with the transformation performed on the train data: >>> X_test = np . array ([[ - 3. , - 1. , 4. ]]) >>> X_test_minmax = min_max_scaler . transform ( X_test ) >>> X_test_minmax array([[-1.5 , 0. , 1.66666667]]) It is possible"
+                },
+                {
+                    "number": 2,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "8.3. Preprocessing data # The sklearn.preprocessing package provides several common utility functions and transformer classes to change raw feature vectors into a representation that is more suitable for the downstream estimators. In general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). If some outliers are present in the set, robust scalers or other transformers can be more appropriate. The behaviors of the different scalers, transformers, and normalizers on a dataset containing marginal outliers are highlighted in Compare the effect of different scalers on data with outliers . 8.3.1. Standardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators implemented in scikit-learn; they might behave badly if the individual features do not more or less look like standard normally distributed data: Gaussian with zero mean and unit variance . In practice we often ignore the shape of the distribution and just transform the data to center it by removing the mean value of each feature, then scale it by dividing non-constant features by their standard deviation. For instance, many elements used in the objective function of a learning algorithm (such as the RBF kernel of Support Vector Machines or the l1 and l2 regularizers of linear models) may assume"
+                }
+            ],
+            "answer": "is scaling features to lie between a given minimum and maximum value, often between zero and one, or so that the maximum absolute value of each feature is scaled to unit size. [1]\n\nThe motivation to use this scaling includes robustness to very small standard deviations of features and preserving zero entries in sparse data. [1]\n\nIn general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). [2]",
+            "error": null
+        },
+        {
+            "question": "What is a Python class?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 6.47,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/classes.html",
+                    "title": "9. Classes — Python 3.15.2 documentation",
+                    "passage": "9. Classes Â¶ Classes provide a means of bundling data and functionality together. Creating a new class creates a new type of object, allowing new instances of that type to be made. Each class instance can have attributes attached to it for maintaining its state. Class instances can also have methods (defined by its class) for modifying its state. Compared with other programming languages, Pythonâs class mechanism adds classes with a minimum of new syntax and semantics. It is a mixture of the class mechanisms found in C++ and Modula-3. Python classes provide all the standard features of Object Oriented Programming: the class inheritance mechanism allows multiple base classes, a derived class can override any methods of its base class or classes, and a method can call the method of a base class with the same name. Objects can contain arbitrary amounts and kinds of data. As is true for modules, classes partake of the dynamic nature of Python: they are created at runtime, and can be modified further after creation. In C++ terminology, normally class members (including the data members) are public (except see below Private Variables ), and all member functions are virtual . As in Modula-3, there are no shorthands for referencing the objectâs members from its methods: the method function is declared with an explicit first"
+                },
+                {
+                    "number": 3,
+                    "url": "https://docs.python.org/3/tutorial/classes.html",
+                    "title": "9. Classes — Python 3.15.2 documentation",
+                    "passage": "such as lists, dictionaries, and most other types. This is usually used to the benefit of the program, since aliases behave like pointers in some respects. For example, passing an object is cheap since only a pointer is passed by the implementation; and if a function modifies an object passed as an argument, the caller will see the change â this eliminates the need for two different argument passing mechanisms as in Pascal. 9.2. Python Scopes and Namespaces Â¶ Before introducing classes, I first have to tell you something about Pythonâs scope rules. Class definitions play some neat tricks with namespaces, and you need to know how scopes and namespaces work to fully understand whatâs going on. Incidentally, knowledge about this subject is useful for any advanced Python programmer. Letâs begin with some definitions. A namespace is a mapping from names to objects. Most namespaces are currently implemented as Python dictionaries, but thatâs normally not noticeable in any way (except for performance), and it may change in the future. Examples of namespaces are: the set of built-in names (containing functions such as abs() , and built-in exception names); the global names in a module; and the local names in a function invocation. In a sense the set of attributes of an object also form a namespace. The important thing to"
+                }
+            ],
+            "answer": "Compared with other programming languages, Pythonâs class mechanism adds classes with a minimum of new syntax and semantics. [1]\n\nPython classes provide all the standard features of Object Oriented Programming: the class inheritance mechanism allows multiple base classes, a derived class can override any methods of its base class or classes, and a method can call the method of a base class with the same name. [1]\n\nPython Scopes and Namespaces Â¶ Before introducing classes, I first have to tell you something about Pythonâs scope rules. [3]",
+            "error": null
+        },
+        {
+            "question": "Explain Python exception handling.",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 11.03,
+            "source_count": 3,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/errors.html",
+                    "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+                    "passage": "and to allow any unexpected exceptions to propagate on. The most common pattern for handling Exception is to print or log the exception and then re-raise it (allowing a caller to handle the exception as well): import sys try : f = open ( 'myfile.txt' ) s = f . readline () i = int ( s . strip ()) except OSError as err : print ( \"OS error:\" , err ) except ValueError : print ( \"Could not convert data to an integer.\" ) except Exception as err : print ( f \"Unexpected { err =} , { type ( err ) =} \" ) raise The try â¦ except statement has an optional else clause , which, when present, must follow all except clauses . It is useful for code that must be executed if the try clause does not raise an exception. For example: for arg in sys . argv [ 1 :]: try : f = open ( arg , 'r' ) except OSError : print ( 'cannot open' , arg ) else : print ( arg , 'has' , len ( f . readlines ()), 'lines' ) f . close () The use of the else clause is better than adding additional code to the try clause because it avoids accidentally catching an exception that"
+                },
+                {
+                    "number": 2,
+                    "url": "https://docs.python.org/3/tutorial/errors.html",
+                    "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+                    "passage": "print ( type ( inst )) # the exception type ... print ( inst . args ) # arguments stored in .args ... print ( inst ) # __str__ allows args to be printed directly, ... # but may be overridden in exception subclasses ... x , y = inst . args # unpack args ... print ( 'x =' , x ) ... print ( 'y =' , y ) ... <class 'Exception'> ('spam', 'eggs') ('spam', 'eggs') x = spam y = eggs The exceptionâs __str__() output is printed as the last part (âdetailâ) of the message for unhandled exceptions. BaseException is the common base class of all exceptions. One of its subclasses, Exception , is the base class of all the non-fatal exceptions. Exceptions which are not subclasses of Exception are not typically handled, because they are used to indicate that the program should terminate. They include SystemExit which is raised by sys.exit() and KeyboardInterrupt which is raised when a user wishes to interrupt the program. Exception can be used as a wildcard that catches (almost) everything. However, it is good practice to be as specific as possible with the types of exceptions that we intend to handle, and to allow any unexpected exceptions to propagate on. The most common pattern for handling Exception is to print or"
+                },
+                {
+                    "number": 4,
+                    "url": "https://docs.python.org/3/tutorial/errors.html",
+                    "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+                    "passage": "see Built-in Exceptions . 8.6. User-defined Exceptions Â¶ Programs may name their own exceptions by creating a new exception class (see Classes for more about Python classes). Exceptions should typically be derived from the Exception class, either directly or indirectly. Exception classes can be defined which do anything any other class can do, but are usually kept simple, often only offering a number of attributes that allow information about the error to be extracted by handlers for the exception. Most exceptions are defined with names that end in âErrorâ, similar to the naming of the standard exceptions. Many standard modules define their own exceptions to report errors that may occur in functions they define. 8.7. Defining Clean-up Actions Â¶ The try statement has another optional clause which is intended to define clean-up actions that must be executed under all circumstances. For example: >>> try : ... raise KeyboardInterrupt ... finally : ... print ( 'Goodbye, world!' ) ... Goodbye, world! Traceback (most recent call last): File \"<stdin>\" , line 2 , in <module> raise KeyboardInterrupt KeyboardInterrupt If a finally clause is present, the finally clause will execute as the last task before the try statement completes. The finally clause runs whether or not the try statement produces an exception. The following points discuss more complex cases when an exception occurs:"
+                }
+            ],
+            "answer": "The most common pattern for handling Exception is to print or log the exception and then re-raise it (allowing a caller to handle the exception as well): import sys try : f = open ( 'myfile.txt' ) s = f . readline () i = int ( s . strip ()) except OSError as err : print ( \"OS error:\" , err ) except ValueError : print ( \"Could not convert data to an integer.\" ) except Exception as err : print ( f \"Unexpected { err =} , { type ( err ) =} \" ) raise The try â¦ except statement has an optional else clause , which, when present, must follow all except clauses . [1]\n\nException classes can be defined which do anything any other class can do, but are usually kept simple, often only offering a number of attributes that allow information about the error to be extracted by handlers for the exception. [4]\n\nExceptions which are not subclasses of Exception are not typically handled, because they are used to indicate that the program should terminate. [2]",
+            "error": null
+        },
+        {
+            "question": "What is linear regression?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 8.31,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+                    "title": "1.1. Linear Models — scikit-learn 1.9.1 documentation",
+                    "passage": "1.1. Linear Models # The following are a set of methods intended for regression in which the target value is expected to be a linear combination of the features. In mathematical notation, the predicted value \\(\\hat{y}\\) can be written as: \\[\\hat{y}(w, x) = w_0 + w_1 x_1 + ... + w_p x_p\\] Across the module, we designate the vector \\(w = (w_1, ..., w_p)\\) as coef_ and \\(w_0\\) as intercept_ . To perform classification with generalized linear models, see Logistic regression . 1.1.1. Ordinary Least Squares # LinearRegression fits a linear model with coefficients \\(w = (w_1, ..., w_p)\\) to minimize the residual sum of squares between the observed targets in the dataset, and the targets predicted by the linear approximation. Mathematically it solves a problem of the form: \\[\\min_{w} || X w - y||_2^2\\] LinearRegression takes in its fit method arguments X , y , sample_weight and stores the coefficients \\(w\\) of the linear model in its coef_ and intercept_ attributes: >>> from sklearn import linear_model >>> reg = linear_model . LinearRegression () >>> reg . fit ([[ 0 , 0 ], [ 1 , 1 ], [ 2 , 2 ]], [ 0 , 1 , 2 ]) LinearRegression() >>> reg . coef_ array([0.5, 0.5]) >>> reg . intercept_ 0.0 The coefficient estimates for Ordinary Least Squares rely"
+                }
+            ],
+            "answer": "Linear Models # The following are a set of methods intended for regression in which the target value is expected to be a linear combination of the features. [1]\n\nOrdinary Least Squares # LinearRegression fits a linear model with coefficients \\(w = (w_1, ..., w_p)\\) to minimize the residual sum of squares between the observed targets in the dataset, and the targets predicted by the linear approximation. [1]",
+            "error": null
+        },
+        {
+            "question": "Explain standardization in machine learning.",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 7.91,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "8.3. Preprocessing data # The sklearn.preprocessing package provides several common utility functions and transformer classes to change raw feature vectors into a representation that is more suitable for the downstream estimators. In general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). If some outliers are present in the set, robust scalers or other transformers can be more appropriate. The behaviors of the different scalers, transformers, and normalizers on a dataset containing marginal outliers are highlighted in Compare the effect of different scalers on data with outliers . 8.3.1. Standardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators implemented in scikit-learn; they might behave badly if the individual features do not more or less look like standard normally distributed data: Gaussian with zero mean and unit variance . In practice we often ignore the shape of the distribution and just transform the data to center it by removing the mean value of each feature, then scale it by dividing non-constant features by their standard deviation. For instance, many elements used in the objective function of a learning algorithm (such as the RBF kernel of Support Vector Machines or the l1 and l2 regularizers of linear models) may assume"
+                }
+            ],
+            "answer": "In general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). [1]\n\nStandardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators implemented in scikit-learn; they might behave badly if the individual features do not more or less look like standard normally distributed data: Gaussian with zero mean and unit variance . [1]",
+            "error": null
+        },
+        {
+            "question": "What is a confusion matrix?",
+            "category": "in_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 9.13,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "than two annotators. >>> from sklearn.metrics import cohen_kappa_score >>> labeling1 = [ 2 , 0 , 2 , 2 , 0 , 1 ] >>> labeling2 = [ 0 , 0 , 2 , 2 , 0 , 2 ] >>> cohen_kappa_score ( labeling1 , labeling2 ) 0.4285714285714286 3.4.4.6. Confusion matrix # The confusion_matrix function evaluates classification accuracy by computing the confusion matrix with each row corresponding to the true class (Wikipedia and other references may use different convention for axes). By definition, entry \\(i, j\\) in a confusion matrix is the number of observations actually in group \\(i\\) , but predicted to be in group \\(j\\) . Here is an example: >>> from sklearn.metrics import confusion_matrix >>> y_true = [ 2 , 0 , 2 , 2 , 0 , 1 ] >>> y_pred = [ 0 , 0 , 2 , 2 , 0 , 2 ] >>> confusion_matrix ( y_true , y_pred ) array([[2, 0, 0], [0, 0, 1], [1, 0, 2]]) ConfusionMatrixDisplay can be used to visually represent a confusion matrix as shown in the Evaluate the performance of a classifier with Confusion Matrix example, which creates the following figure: The parameter normalize allows to report ratios instead of counts. The confusion matrix can be normalized in 3 different ways: 'pred' , 'true' , and 'all'"
+                }
+            ],
+            "answer": "Confusion matrix # The confusion_matrix function evaluates classification accuracy by computing the confusion matrix with each row corresponding to the true class (Wikipedia and other references may use different convention for axes). [1]\n\nBy definition, entry \\(i, j\\) in a confusion matrix is the number of observations actually in group \\(i\\) , but predicted to be in group \\(j\\) . [1]",
+            "error": null
+        },
+        {
+            "question": "How to make pizza?",
+            "category": "out_of_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.06,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is today's weather?",
+            "category": "out_of_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "Who is the president of India?",
+            "category": "out_of_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is the price of gold today?",
+            "category": "out_of_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "How to book a flight ticket?",
+            "category": "out_of_scope",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is Python's magic_predict function?",
+            "category": "unsupported",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 6.38,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 4,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "is associated with one of the k highest predicted scores. accuracy_score is the special case of k = 1 . The function covers the binary and multiclass classification cases but not the multilabel case. If \\(\\hat{f}_{i,j}\\) is the predicted class for the \\(i\\) -th sample corresponding to the \\(j\\) -th largest predicted score and \\(y_i\\) is the corresponding true value, then the fraction of correct predictions over \\(n_\\text{samples}\\) is defined as \\[\\texttt{top-k accuracy}(y, \\hat{f}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples}-1} \\sum_{j=1}^{k} 1(\\hat{f}_{i,j} = y_i)\\] where \\(k\\) is the number of guesses allowed and \\(1(x)\\) is the indicator function . >>> import numpy as np >>> from sklearn.metrics import top_k_accuracy_score >>> y_true = np . array ([ 0 , 1 , 2 , 2 ]) >>> y_score = np . array ([[ 0.5 , 0.2 , 0.2 ], ... [ 0.3 , 0.4 , 0.2 ], ... [ 0.2 , 0.4 , 0.3 ], ... [ 0.7 , 0.2 , 0.1 ]]) >>> top_k_accuracy_score ( y_true , y_score , k = 2 ) 0.75 >>> # Not normalizing gives the number of \"correctly\" classified samples >>> top_k_accuracy_score ( y_true , y_score , k = 2 , normalize = False ) 3.0 3.4.4.4. Balanced accuracy score # The balanced_accuracy_score function computes the balanced accuracy , which avoids inflated performance estimates on imbalanced datasets. It is"
+                }
+            ],
+            "answer": "is associated with one of the k highest predicted scores. accuracy_score is the special case of k = 1 . [4]",
+            "error": null
+        },
+        {
+            "question": "What is the accuracy of my private ML model?",
+            "category": "unsupported",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 1.74,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "match with the true set of labels, then the subset accuracy is 1.0; otherwise it is 0.0. If \\(\\hat{y}_i\\) is the predicted value of the \\(i\\) -th sample and \\(y_i\\) is the corresponding true value, then the fraction of correct predictions over \\(n_\\text{samples}\\) is defined as \\[\\texttt{accuracy}(y, \\hat{y}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples}-1} 1(\\hat{y}_i = y_i)\\] where \\(1(x)\\) is the indicator function . >>> import numpy as np >>> from sklearn.metrics import accuracy_score >>> y_pred = [ 0 , 2 , 1 , 3 ] >>> y_true = [ 0 , 1 , 2 , 3 ] >>> accuracy_score ( y_true , y_pred ) 0.5 >>> accuracy_score ( y_true , y_pred , normalize = False ) 2.0 In the multilabel case with binary label indicators: >>> accuracy_score ( np . array ([[ 0 , 1 ], [ 1 , 1 ]]), np . ones (( 2 , 2 ))) 0.5 Examples See Test with permutations the significance of a classification score for an example of accuracy score usage using permutations of the dataset. 3.4.4.3. Top-k accuracy score # The top_k_accuracy_score function is a generalization of accuracy_score . The difference is that a prediction is considered correct as long as the true label is associated with one of the k highest predicted scores. accuracy_score is the special case of k = 1 ."
+                }
+            ],
+            "answer": "match with the true set of labels, then the subset accuracy is 1.0; otherwise it is 0.0. [1]",
+            "error": null
+        },
+        {
+            "question": "What is the secret API key of scikit-learn?",
+            "category": "unsupported",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 6.16,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is the training dataset of my private model?",
+            "category": "unsupported",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.06,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "Explain sklearn's quantum_magic_classifier.",
+            "category": "unsupported",
+            "method": "dense",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 3.75,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "is associated with one of the k highest predicted scores. accuracy_score is the special case of k = 1 . The function covers the binary and multiclass classification cases but not the multilabel case. If \\(\\hat{f}_{i,j}\\) is the predicted class for the \\(i\\) -th sample corresponding to the \\(j\\) -th largest predicted score and \\(y_i\\) is the corresponding true value, then the fraction of correct predictions over \\(n_\\text{samples}\\) is defined as \\[\\texttt{top-k accuracy}(y, \\hat{f}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples}-1} \\sum_{j=1}^{k} 1(\\hat{f}_{i,j} = y_i)\\] where \\(k\\) is the number of guesses allowed and \\(1(x)\\) is the indicator function . >>> import numpy as np >>> from sklearn.metrics import top_k_accuracy_score >>> y_true = np . array ([ 0 , 1 , 2 , 2 ]) >>> y_score = np . array ([[ 0.5 , 0.2 , 0.2 ], ... [ 0.3 , 0.4 , 0.2 ], ... [ 0.2 , 0.4 , 0.3 ], ... [ 0.7 , 0.2 , 0.1 ]]) >>> top_k_accuracy_score ( y_true , y_score , k = 2 ) 0.75 >>> # Not normalizing gives the number of \"correctly\" classified samples >>> top_k_accuracy_score ( y_true , y_score , k = 2 , normalize = False ) 3.0 3.4.4.4. Balanced accuracy score # The balanced_accuracy_score function computes the balanced accuracy , which avoids inflated performance estimates on imbalanced datasets. It is"
+                },
+                {
+                    "number": 4,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "figure shows the ROC curve and ROC-AUC score for a classifier aimed to distinguish the virginica flower from the rest of the species in the Iris plants dataset : For more information see the Wikipedia article on AUC . 3.4.4.15.1. Binary case # In the binary case , you can either provide the probability estimates, using the classifier.predict_proba() method, or the non-thresholded decision values given by the classifier.decision_function() method. In the case of providing the probability estimates, the probability of the class with the “greater label” should be provided. The “greater label” corresponds to classifier.classes_[1] and thus classifier.predict_proba(X)[:, 1] . Therefore, the y_score parameter is of size (n_samples,). >>> from sklearn.datasets import load_breast_cancer >>> from sklearn.linear_model import LogisticRegression >>> from sklearn.metrics import roc_auc_score >>> X , y = load_breast_cancer ( return_X_y = True ) >>> clf = LogisticRegression () . fit ( X , y ) >>> clf . classes_ array([0, 1]) We can use the probability estimates corresponding to clf.classes_[1] . >>> y_score = clf . predict_proba ( X )[:, 1 ] >>> roc_auc_score ( y , y_score ) 0.99 Otherwise, we can use the non-thresholded decision values >>> roc_auc_score ( y , clf . decision_function ( X )) 0.99 3.4.4.15.2. Multi-class case # The roc_auc_score function can also be used in multi-class classification . Two averaging strategies are"
+                }
+            ],
+            "answer": "The “greater label” corresponds to classifier.classes_[1] and thus classifier.predict_proba(X)[:, 1] . [4]",
+            "error": null
+        },
+        {
+            "question": "What is logistic regression?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 6.65,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 3,
+                    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+                    "title": "1.1. Linear Models — scikit-learn 1.9.1 documentation",
+                    "passage": "on correlated data. References [ 1 ] Christopher M. Bishop: Pattern Recognition and Machine Learning, Chapter 7.2.1 [ 2 ] David Wipf and Srikantan Nagarajan: A New View of Automatic Relevance Determination [ 3 ] Michael E. Tipping: Sparse Bayesian Learning and the Relevance Vector Machine [ 4 ] Tristan Fletcher: Relevance Vector Machines Explained 1.1.11. Logistic regression # The logistic regression is implemented in LogisticRegression . Despite its name, it is implemented as a linear model for classification rather than regression in terms of the scikit-learn/ML nomenclature. The logistic regression is also known in the literature as logit regression, maximum-entropy classification (MaxEnt) or the log-linear classifier. In this model, the probabilities describing the possible outcomes of a single trial"
+                },
+                {
+                    "number": 5,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "array ([ 0 , 1 , 2 , 3 ]) >>> labels = np . array ([ 0 , 1 , 2 , 3 ]) >>> est = svm . LinearSVC () >>> est . fit ( X , Y ) LinearSVC() >>> pred_decision = est . decision_function ([[ - 1 ], [ 2 ], [ 3 ]]) >>> y_true = [ 0 , 2 , 3 ] >>> hinge_loss ( y_true , pred_decision , labels = labels ) 0.56 3.4.4.12. Log loss # Log loss, also called logistic regression loss or cross-entropy loss, is defined on probability estimates. It is commonly used in (multinomial) logistic regression and neural networks, as well as in some variants of expectation-maximization, and can"
+                }
+            ],
+            "answer": "Logistic regression # The logistic regression is implemented in LogisticRegression . [3]\n\nThe logistic regression is also known in the literature as logit regression, maximum-entropy classification (MaxEnt) or the log-linear classifier. [3]\n\nLog loss # Log loss, also called logistic regression loss or cross-entropy loss, is defined on probability estimates. [5]",
+            "error": null
+        },
+        {
+            "question": "What is a Python list?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 4.31,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 3,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "retrieved at the same time using the enumerate() function. >>> for i , v in enumerate ([ 'tic' , 'tac' , 'toe' ]): ... print ( i , v ) ... 0 tic 1 tac 2 toe To loop over two or more sequences at the same time, the entries can be paired with the zip() function. >>> questions = [ 'name' , 'quest' , 'favorite color' ] >>> answers = [ 'lancelot' , 'the holy grail' , 'blue' ] >>> for q , a in zip ( questions , answers ): ... print ( 'What is your {0} ? It is {1} .' . format ( q , a )) ... What is your name? It is lancelot. What"
+                }
+            ],
+            "answer": "retrieved at the same time using the enumerate() function. >>> for i , v in enumerate ([ 'tic' , 'tac' , 'toe' ]): ... print ( i , v ) ... [3]",
+            "error": null
+        },
+        {
+            "question": "Explain Python dictionaries.",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 7.67,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "Similarly to list comprehensions , set comprehensions are also supported, including comprehensions with unpacking: >>> a = { x for x in 'abracadabra' if x not in 'abc' } >>> a {'r', 'd'} >>> fruits = [{ 'apple' , 'avocado' , 'apricot' }, { 'banana' , 'blueberry' }] >>> { * fruit for fruit in fruits } {'blueberry', 'banana', 'avocado', 'apple', 'apricot'} 5.5. Dictionaries Â¶ Another useful data type built into Python is the dictionary (see Mapping types â dict, frozendict ). Dictionaries are sometimes found in other languages as âassociative memoriesâ or âassociative arraysâ. Unlike sequences, which are indexed by a range of numbers, dictionaries are indexed by keys , which can be any immutable type; strings and numbers"
+                },
+                {
+                    "number": 4,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "tel True >>> 'jack' not in tel False The dict() constructor builds dictionaries directly from sequences of key-value pairs: >>> dict ([( 'sape' , 4139 ), ( 'guido' , 4127 ), ( 'jack' , 4098 )]) {'sape': 4139, 'guido': 4127, 'jack': 4098} In addition, dict comprehensions can be used to create dictionaries from arbitrary key and value expressions: >>> { x : x ** 2 for x in ( 2 , 4 , 6 )} {2: 4, 4: 16, 6: 36} And dictionary unpacking (via ** ) can be used to merge multiple dictionaries: >>> odds = { i : i ** 2 for i in ( 1 , 3 , 5 )} >>> evens = { i : i"
+                }
+            ],
+            "answer": "Dictionaries Â¶ Another useful data type built into Python is the dictionary (see Mapping types â dict, frozendict ). [1]\n\nUnlike sequences, which are indexed by a range of numbers, dictionaries are indexed by keys , which can be any immutable type; strings and numbers [1]\n\ntel True >>> 'jack' not in tel False The dict() constructor builds dictionaries directly from sequences of key-value pairs: >>> dict ([( 'sape' , 4139 ), ( 'guido' , 4127 ), ( 'jack' , 4098 )]) {'sape': 4139, 'guido': 4127, 'jack': 4098} In addition, dict comprehensions can be used to create dictionaries from arbitrary key and value expressions: >>> { x : x ** 2 for x in ( 2 , 4 , 6 )} {2: 4, 4: 16, 6: 36} And dictionary unpacking (via ** ) can be used to merge multiple dictionaries: >>> odds = { i : i ** 2 for i in ( 1 , 3 , 5 )} >>> evens = { i : i [4]",
+            "error": null
+        },
+        {
+            "question": "What is cross-validation?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 4.3,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+                    "title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.9.1 documentation",
+                    "passage": "train another estimator in ensemble methods. The available cross validation iterators are introduced in the following section. Examples Receiver Operating Characteristic (ROC) with cross validation , Recursive feature elimination with cross-validation , Custom refit strategy of a grid search with cross-validation , Sample pipeline for text feature extraction and evaluation , Plotting Cross-Validated Predictions , Nested versus non-nested cross-validation . 3.1.2. Cross validation iterators # The following sections list utilities to generate indices that can be used to generate dataset splits according to different cross validation strategies. 3.1.2.1. Cross-validation iterators for i.i.d. data # Assuming that some data is Independent and Identically Distributed (i.i.d.) is making the assumption that all samples stem from the same generative process and that the"
+                },
+                {
+                    "number": 2,
+                    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+                    "title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.9.1 documentation",
+                    "passage": "We can see that StratifiedKFold preserves the class ratios (approximately 1 / 10) in both train and test datasets. Here is a visualization of the cross-validation behavior. RepeatedStratifiedKFold can be used to repeat Stratified K-Fold n times with different randomization in each repetition. 3.1.2.2.2. Stratified Shuffle Split # StratifiedShuffleSplit is a variation of ShuffleSplit , which returns stratified splits, i.e. which creates splits by preserving the same percentage for each target class as in the complete set. Here is a visualization of the cross-validation behavior. 3.1.2.3. Predefined fold-splits / Validation-sets # For some datasets, a pre-defined split of the data into training- and validation fold or into several cross-validation folds already exists. Using PredefinedSplit it is possible to use these"
+                }
+            ],
+            "answer": "Predefined fold-splits / Validation-sets # For some datasets, a pre-defined split of the data into training- and validation fold or into several cross-validation folds already exists. [2]\n\nCross validation iterators # The following sections list utilities to generate indices that can be used to generate dataset splits according to different cross validation strategies. [1]",
+            "error": null
+        },
+        {
+            "question": "What is feature scaling?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 4.39,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "is scaling features to lie between a given minimum and maximum value, often between zero and one, or so that the maximum absolute value of each feature is scaled to unit size. This can be achieved using MinMaxScaler or MaxAbsScaler , respectively. The motivation to use this scaling includes robustness to very small standard deviations of features and preserving zero entries in sparse data. Here is an example to scale a toy data matrix to the [0, 1] range: >>> X_train = np . array ([[ 1. , - 1. , 2. ], ... [ 2. , 0. , 0. ], ... [ 0. , 1. , - 1. ]]) ... >>> min_max_scaler = preprocessing . MinMaxScaler () >>> X_train_minmax"
+                }
+            ],
+            "answer": "is scaling features to lie between a given minimum and maximum value, often between zero and one, or so that the maximum absolute value of each feature is scaled to unit size. [1]",
+            "error": null
+        },
+        {
+            "question": "What is a Python class?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 4.95,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 3,
+                    "url": "https://docs.python.org/3/tutorial/classes.html",
+                    "title": "9. Classes — Python 3.15.2 documentation",
+                    "passage": "argument of a method is called self . This is nothing more than a convention: the name self has absolutely no special meaning to Python. Note, however, that by not following the convention your code may be less readable to other Python programmers, and it is also conceivable that a class browser program might be written that relies upon such a convention. Any function object that is a class attribute defines a method for instances of that class. It is not necessary that the function definition is textually enclosed in the class definition: assigning a function object to a local variable in the class is also ok. For example: # Function defined outside the class def f1 ( self ,"
+                }
+            ],
+            "answer": "Note, however, that by not following the convention your code may be less readable to other Python programmers, and it is also conceivable that a class browser program might be written that relies upon such a convention. [3]\n\nFor example: # Function defined outside the class def f1 ( self , [3]",
+            "error": null
+        },
+        {
+            "question": "Explain Python exception handling.",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 6.53,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/errors.html",
+                    "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+                    "passage": "else clause is better than adding additional code to the try clause because it avoids accidentally catching an exception that wasnât raised by the code being protected by the try â¦ except statement. Exception handlers do not handle only exceptions that occur immediately in the try clause , but also those that occur inside functions that are called (even indirectly) in the try clause . For example: >>> def this_fails (): ... x = 1 / 0 ... >>> try : ... this_fails () ... except ZeroDivisionError as err : ... print ( 'Handling run-time error:' , err ) ... Handling run-time error: division by zero 8.4. Raising Exceptions Â¶ The raise statement allows the programmer to force a specified"
+                },
+                {
+                    "number": 3,
+                    "url": "https://docs.python.org/3/tutorial/errors.html",
+                    "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+                    "passage": "Handling run-time error: division by zero 8.4. Raising Exceptions Â¶ The raise statement allows the programmer to force a specified exception to occur. For example: >>> raise NameError ( 'HiThere' ) Traceback (most recent call last): File \"<stdin>\" , line 1 , in <module> raise NameError ( 'HiThere' ) NameError : HiThere The sole argument to raise indicates the exception to be raised. This must be either an exception instance or an exception class (a class that derives from BaseException , such as Exception or one of its subclasses). If an exception class is passed, it will be implicitly instantiated by calling its constructor with no arguments: raise ValueError # shorthand for 'raise ValueError()' If you need to determine whether"
+                }
+            ],
+            "answer": "Exception handlers do not handle only exceptions that occur immediately in the try clause , but also those that occur inside functions that are called (even indirectly) in the try clause . [1]\n\nFor example: >>> def this_fails (): ... x = 1 / 0 ... >>> try : ... this_fails () ... except ZeroDivisionError as err : ... print ( 'Handling run-time error:' , err ) ... [1]\n\nFor example: >>> raise NameError ( 'HiThere' ) Traceback (most recent call last): File \"<stdin>\" , line 1 , in <module> raise NameError ( 'HiThere' ) NameError : HiThere The sole argument to raise indicates the exception to be raised. [3]",
+            "error": null
+        },
+        {
+            "question": "What is linear regression?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 4.93,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 4,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "the diagonal depending on the estimated quantile level. All in all, while intuitive to read, this plot does not really inform us on what to do to obtain a better model. The right-hand side plot shows the residuals (i.e. the difference between the actual and the predicted values) vs. the predicted values. This plot makes it easier to visualize if the residuals follow and homoscedastic or heteroschedastic distribution. In particular, if the true distribution of y|X is Poisson or Gamma distributed, it is expected that the variance of the residuals of the optimal model would grow with the predicted value of E[y|X] (either linearly for Poisson or quadratically for Gamma). When fitting a linear least squares regression model (see LinearRegression"
+                }
+            ],
+            "answer": "When fitting a linear least squares regression model (see LinearRegression [4]",
+            "error": null
+        },
+        {
+            "question": "Explain standardization in machine learning.",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 6.1,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "8.3. Preprocessing data # The sklearn.preprocessing package provides several common utility functions and transformer classes to change raw feature vectors into a representation that is more suitable for the downstream estimators. In general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). If some outliers are present in the set, robust scalers or other transformers can be more appropriate. The behaviors of the different scalers, transformers, and normalizers on a dataset containing marginal outliers are highlighted in Compare the effect of different scalers on data with outliers . 8.3.1. Standardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators"
+                },
+                {
+                    "number": 2,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "Standardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators implemented in scikit-learn; they might behave badly if the individual features do not more or less look like standard normally distributed data: Gaussian with zero mean and unit variance . In practice we often ignore the shape of the distribution and just transform the data to center it by removing the mean value of each feature, then scale it by dividing non-constant features by their standard deviation. For instance, many elements used in the objective function of a learning algorithm (such as the RBF kernel of Support Vector Machines or the l1 and l2 regularizers of linear models) may assume"
+                }
+            ],
+            "answer": "Standardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators [1]\n\nIn general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). [1]\n\nStandardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators implemented in scikit-learn; they might behave badly if the individual features do not more or less look like standard normally distributed data: Gaussian with zero mean and unit variance . [2]",
+            "error": null
+        },
+        {
+            "question": "What is a confusion matrix?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 7.51,
+            "source_count": 3,
+            "sources": [
+                {
+                    "number": 2,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "but predicted to be in group \\(j\\) . Here is an example: >>> from sklearn.metrics import confusion_matrix >>> y_true = [ 2 , 0 , 2 , 2 , 0 , 1 ] >>> y_pred = [ 0 , 0 , 2 , 2 , 0 , 2 ] >>> confusion_matrix ( y_true , y_pred ) array([[2, 0, 0], [0, 0, 1], [1, 0, 2]]) ConfusionMatrixDisplay can be used to visually represent a confusion matrix as shown in the Evaluate the performance of a classifier with Confusion Matrix example, which creates the following figure: The parameter normalize allows to report ratios instead of counts. The confusion matrix can be normalized in 3 different ways: 'pred' , 'true' , and 'all'"
+                },
+                {
+                    "number": 3,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "than two annotators. >>> from sklearn.metrics import cohen_kappa_score >>> labeling1 = [ 2 , 0 , 2 , 2 , 0 , 1 ] >>> labeling2 = [ 0 , 0 , 2 , 2 , 0 , 2 ] >>> cohen_kappa_score ( labeling1 , labeling2 ) 0.4285714285714286 3.4.4.6. Confusion matrix # The confusion_matrix function evaluates classification accuracy by computing the confusion matrix with each row corresponding to the true class (Wikipedia and other references may use different convention for axes). By definition, entry \\(i, j\\) in a confusion matrix is the number of observations actually in group \\(i\\) , but predicted to be in group \\(j\\) . Here is an example: >>> from sklearn.metrics import confusion_matrix >>> y_true ="
+                },
+                {
+                    "number": 5,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "labels. The maximum value is always +1. For additional information, see [WikipediaMCC2021] . Here is a small example illustrating the usage of the matthews_corrcoef function: >>> from sklearn.metrics import matthews_corrcoef >>> y_true = [ + 1 , + 1 , + 1 , - 1 ] >>> y_pred = [ + 1 , - 1 , + 1 , + 1 ] >>> matthews_corrcoef ( y_true , y_pred ) -0.33 References [ WikipediaMCC2021 ] Wikipedia contributors. Phi coefficient. Wikipedia, The Free Encyclopedia. April 21, 2021, 12:21 CEST. Available at: https://en.wikipedia.org/wiki/Phi_coefficient Accessed April 21, 2021. 3.4.4.14. Multi-label confusion matrix # The multilabel_confusion_matrix function computes class-wise (default) or sample-wise (samplewise=True) multilabel confusion matrix to evaluate the accuracy of a classification. multilabel_confusion_matrix also"
+                }
+            ],
+            "answer": "Confusion matrix # The confusion_matrix function evaluates classification accuracy by computing the confusion matrix with each row corresponding to the true class (Wikipedia and other references may use different convention for axes). [3]\n\nMulti-label confusion matrix # The multilabel_confusion_matrix function computes class-wise (default) or sample-wise (samplewise=True) multilabel confusion matrix to evaluate the accuracy of a classification. multilabel_confusion_matrix also [5]\n\nHere is an example: >>> from sklearn.metrics import confusion_matrix >>> y_true = [ 2 , 0 , 2 , 2 , 0 , 1 ] >>> y_pred = [ 0 , 0 , 2 , 2 , 0 , 2 ] >>> confusion_matrix ( y_true , y_pred ) array([[2, 0, 0], [0, 0, 1], [1, 0, 2]]) ConfusionMatrixDisplay can be used to visually represent a confusion matrix as shown in the Evaluate the performance of a classifier with Confusion Matrix example, which creates the following figure: The parameter normalize allows to report ratios instead of counts. [2]",
+            "error": null
+        },
+        {
+            "question": "How to make pizza?",
+            "category": "out_of_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.06,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is today's weather?",
+            "category": "out_of_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "Who is the president of India?",
+            "category": "out_of_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is the price of gold today?",
+            "category": "out_of_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "How to book a flight ticket?",
+            "category": "out_of_scope",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is Python's magic_predict function?",
+            "category": "unsupported",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 3.38,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 4,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "is associated with one of the k highest predicted scores. accuracy_score is the special case of k = 1 . The function covers the binary and multiclass classification cases but not the multilabel case. If \\(\\hat{f}_{i,j}\\) is the predicted class for the \\(i\\) -th sample corresponding to the \\(j\\) -th largest predicted score and \\(y_i\\) is the corresponding true value, then the fraction of correct predictions over \\(n_\\text{samples}\\) is defined as \\[\\texttt{top-k accuracy}(y, \\hat{f}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples}-1} \\sum_{j=1}^{k} 1(\\hat{f}_{i,j} = y_i)\\] where \\(k\\) is the number of guesses allowed and \\(1(x)\\) is the indicator function . >>> import numpy as np >>> from sklearn.metrics import top_k_accuracy_score >>> y_true = np . array ([ 0 , 1 , 2 , 2 ]) >>> y_score = np . array ([[ 0.5 , 0.2 , 0.2 ], ... [ 0.3 , 0.4 , 0.2 ], ... [ 0.2 , 0.4 , 0.3 ], ... [ 0.7 , 0.2 , 0.1 ]]) >>> top_k_accuracy_score ( y_true , y_score , k = 2 ) 0.75 >>> # Not normalizing gives the number of \"correctly\" classified samples >>> top_k_accuracy_score ( y_true , y_score , k = 2 , normalize = False ) 3.0 3.4.4.4. Balanced accuracy score # The balanced_accuracy_score function computes the balanced accuracy , which avoids inflated performance estimates on imbalanced datasets. It is"
+                }
+            ],
+            "answer": "is associated with one of the k highest predicted scores. accuracy_score is the special case of k = 1 . [4]",
+            "error": null
+        },
+        {
+            "question": "What is the accuracy of my private ML model?",
+            "category": "unsupported",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 3.51,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "match with the true set of labels, then the subset accuracy is 1.0; otherwise it is 0.0. If \\(\\hat{y}_i\\) is the predicted value of the \\(i\\) -th sample and \\(y_i\\) is the corresponding true value, then the fraction of correct predictions over \\(n_\\text{samples}\\) is defined as \\[\\texttt{accuracy}(y, \\hat{y}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples}-1} 1(\\hat{y}_i = y_i)\\] where \\(1(x)\\) is the indicator function . >>> import numpy as np >>> from sklearn.metrics import accuracy_score >>> y_pred = [ 0 , 2 , 1 , 3 ] >>> y_true = [ 0 , 1 , 2 , 3 ] >>> accuracy_score ( y_true , y_pred ) 0.5 >>> accuracy_score ( y_true , y_pred , normalize = False ) 2.0 In the multilabel case with binary label indicators: >>> accuracy_score ( np . array ([[ 0 , 1 ], [ 1 , 1 ]]), np . ones (( 2 , 2 ))) 0.5 Examples See Test with permutations the significance of a classification score for an example of accuracy score usage using permutations of the dataset. 3.4.4.3. Top-k accuracy score # The top_k_accuracy_score function is a generalization of accuracy_score . The difference is that a prediction is considered correct as long as the true label is associated with one of the k highest predicted scores. accuracy_score is the special case of k = 1 ."
+                }
+            ],
+            "answer": "match with the true set of labels, then the subset accuracy is 1.0; otherwise it is 0.0. [1]",
+            "error": null
+        },
+        {
+            "question": "What is the secret API key of scikit-learn?",
+            "category": "unsupported",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 3.14,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 2,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "the keys are unique (within one dictionary). A pair of braces creates an empty dictionary: {} . Placing a comma-separated list of key:value pairs within the braces adds initial key:value pairs to the dictionary; this is also the way dictionaries are written on output. The main operations on a dictionary are storing a value with some key and extracting the value given the key. It is also possible to delete a key:value pair with del . If you store using a key that is already in use, the old value associated with that key is forgotten. Extracting a value for a non-existent key by subscripting ( d[key] ) raises a KeyError . To avoid getting this error when trying to"
+                }
+            ],
+            "answer": "the keys are unique (within one dictionary). [2]",
+            "error": null
+        },
+        {
+            "question": "What is the training dataset of my private model?",
+            "category": "unsupported",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.08,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "Explain sklearn's quantum_magic_classifier.",
+            "category": "unsupported",
+            "method": "bm25",
+            "chunk_size": 120,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 5.81,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "is associated with one of the k highest predicted scores. accuracy_score is the special case of k = 1 . The function covers the binary and multiclass classification cases but not the multilabel case. If \\(\\hat{f}_{i,j}\\) is the predicted class for the \\(i\\) -th sample corresponding to the \\(j\\) -th largest predicted score and \\(y_i\\) is the corresponding true value, then the fraction of correct predictions over \\(n_\\text{samples}\\) is defined as \\[\\texttt{top-k accuracy}(y, \\hat{f}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples}-1} \\sum_{j=1}^{k} 1(\\hat{f}_{i,j} = y_i)\\] where \\(k\\) is the number of guesses allowed and \\(1(x)\\) is the indicator function . >>> import numpy as np >>> from sklearn.metrics import top_k_accuracy_score >>> y_true = np . array ([ 0 , 1 , 2 , 2 ]) >>> y_score = np . array ([[ 0.5 , 0.2 , 0.2 ], ... [ 0.3 , 0.4 , 0.2 ], ... [ 0.2 , 0.4 , 0.3 ], ... [ 0.7 , 0.2 , 0.1 ]]) >>> top_k_accuracy_score ( y_true , y_score , k = 2 ) 0.75 >>> # Not normalizing gives the number of \"correctly\" classified samples >>> top_k_accuracy_score ( y_true , y_score , k = 2 , normalize = False ) 3.0 3.4.4.4. Balanced accuracy score # The balanced_accuracy_score function computes the balanced accuracy , which avoids inflated performance estimates on imbalanced datasets. It is"
+                },
+                {
+                    "number": 4,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "figure shows the ROC curve and ROC-AUC score for a classifier aimed to distinguish the virginica flower from the rest of the species in the Iris plants dataset : For more information see the Wikipedia article on AUC . 3.4.4.15.1. Binary case # In the binary case , you can either provide the probability estimates, using the classifier.predict_proba() method, or the non-thresholded decision values given by the classifier.decision_function() method. In the case of providing the probability estimates, the probability of the class with the “greater label” should be provided. The “greater label” corresponds to classifier.classes_[1] and thus classifier.predict_proba(X)[:, 1] . Therefore, the y_score parameter is of size (n_samples,). >>> from sklearn.datasets import load_breast_cancer >>> from sklearn.linear_model import LogisticRegression >>> from sklearn.metrics import roc_auc_score >>> X , y = load_breast_cancer ( return_X_y = True ) >>> clf = LogisticRegression () . fit ( X , y ) >>> clf . classes_ array([0, 1]) We can use the probability estimates corresponding to clf.classes_[1] . >>> y_score = clf . predict_proba ( X )[:, 1 ] >>> roc_auc_score ( y , y_score ) 0.99 Otherwise, we can use the non-thresholded decision values >>> roc_auc_score ( y , clf . decision_function ( X )) 0.99 3.4.4.15.2. Multi-class case # The roc_auc_score function can also be used in multi-class classification . Two averaging strategies are"
+                }
+            ],
+            "answer": "The “greater label” corresponds to classifier.classes_[1] and thus classifier.predict_proba(X)[:, 1] . [4]",
+            "error": null
+        },
+        {
+            "question": "What is logistic regression?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 8.12,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 2,
+                    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+                    "title": "1.1. Linear Models — scikit-learn 1.9.1 documentation",
+                    "passage": "\\lambda = \\{\\lambda_{1},...,\\lambda_{p}\\}\\) . In contrast to the Bayesian Ridge Regression , each coordinate of \\(w_{i}\\) has its own standard deviation \\(\\frac{1}{\\lambda_i}\\) . The prior over all \\(\\lambda_i\\) is chosen to be the same gamma distribution given by the hyperparameters \\(\\lambda_1\\) and \\(\\lambda_2\\) . ARD is also known in the literature as Sparse Bayesian Learning and Relevance Vector Machine [ 3 ] [ 4 ] . See Comparing Linear Bayesian Regressors for a worked-out comparison between ARD and Bayesian Ridge Regression . See L1-based models for Sparse Signals for a comparison between various methods - Lasso, ARD and ElasticNet - on correlated data. References [ 1 ] Christopher M. Bishop: Pattern Recognition and Machine Learning, Chapter 7.2.1 [ 2 ] David Wipf and Srikantan Nagarajan: A New View of Automatic Relevance Determination [ 3 ] Michael E. Tipping: Sparse Bayesian Learning and the Relevance Vector Machine [ 4 ] Tristan Fletcher: Relevance Vector Machines Explained 1.1.11. Logistic regression # The logistic regression is implemented in LogisticRegression . Despite its name, it is implemented as a linear model for classification rather than regression in terms of the scikit-learn/ML nomenclature. The logistic regression is also known in the literature as logit regression, maximum-entropy classification (MaxEnt) or the log-linear classifier. In this model, the probabilities describing the possible outcomes of a single trial"
+                }
+            ],
+            "answer": "Logistic regression # The logistic regression is implemented in LogisticRegression . [2]\n\nThe logistic regression is also known in the literature as logit regression, maximum-entropy classification (MaxEnt) or the log-linear classifier. [2]",
+            "error": null
+        },
+        {
+            "question": "What is a Python list?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 8.05,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 2,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "retrieved at the same time using the enumerate() function. >>> for i , v in enumerate ([ 'tic' , 'tac' , 'toe' ]): ... print ( i , v ) ... 0 tic 1 tac 2 toe To loop over two or more sequences at the same time, the entries can be paired with the zip() function. >>> questions = [ 'name' , 'quest' , 'favorite color' ] >>> answers = [ 'lancelot' , 'the holy grail' , 'blue' ] >>> for q , a in zip ( questions , answers ): ... print ( 'What is your {0} ? It is {1} .' . format ( q , a )) ... What is your name? It is lancelot. What is your quest? It is the holy grail. What is your favorite color? It is blue. To loop over a sequence in reverse, first specify the sequence in a forward direction and then call the reversed() function. >>> for i in reversed ( range ( 1 , 10 , 2 )): ... print ( i ) ... 9 7 5 3 1 To loop over a sequence in sorted order, use the sorted() function which returns a new sorted list while leaving the source unaltered. >>> basket = [ 'apple' , 'orange' , 'apple' , 'pear' , 'orange' , 'banana'"
+                }
+            ],
+            "answer": "retrieved at the same time using the enumerate() function. >>> for i , v in enumerate ([ 'tic' , 'tac' , 'toe' ]): ... print ( i , v ) ... [2]\n\n0 tic 1 tac 2 toe To loop over two or more sequences at the same time, the entries can be paired with the zip() function. >>> questions = [ 'name' , 'quest' , 'favorite color' ] >>> answers = [ 'lancelot' , 'the holy grail' , 'blue' ] >>> for q , a in zip ( questions , answers ): ... print ( 'What is your {0} ? [2]",
+            "error": null
+        },
+        {
+            "question": "Explain Python dictionaries.",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 5.97,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "Similarly to list comprehensions , set comprehensions are also supported, including comprehensions with unpacking: >>> a = { x for x in 'abracadabra' if x not in 'abc' } >>> a {'r', 'd'} >>> fruits = [{ 'apple' , 'avocado' , 'apricot' }, { 'banana' , 'blueberry' }] >>> { * fruit for fruit in fruits } {'blueberry', 'banana', 'avocado', 'apple', 'apricot'} 5.5. Dictionaries Â¶ Another useful data type built into Python is the dictionary (see Mapping types â dict, frozendict ). Dictionaries are sometimes found in other languages as âassociative memoriesâ or âassociative arraysâ. Unlike sequences, which are indexed by a range of numbers, dictionaries are indexed by keys , which can be any immutable type; strings and numbers can always be keys. Tuples can be used as keys if they contain only strings, numbers, or tuples; if a tuple contains any mutable object either directly or indirectly, it cannot be used as a key. You canât use lists as keys, since lists can be modified in place using index assignments, slice assignments, or methods like append() and extend() . It is best to think of a dictionary as a set of key: value pairs, with the requirement that the keys are unique (within one dictionary). A pair of braces creates an empty dictionary: {} . Placing a comma-separated"
+                }
+            ],
+            "answer": "Dictionaries Â¶ Another useful data type built into Python is the dictionary (see Mapping types â dict, frozendict ). [1]\n\nIt is best to think of a dictionary as a set of key: value pairs, with the requirement that the keys are unique (within one dictionary). [1]\n\nUnlike sequences, which are indexed by a range of numbers, dictionaries are indexed by keys , which can be any immutable type; strings and numbers can always be keys. [1]",
+            "error": null
+        },
+        {
+            "question": "What is cross-validation?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 6.79,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+                    "title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.9.1 documentation",
+                    "passage": "train another estimator in ensemble methods. The available cross validation iterators are introduced in the following section. Examples Receiver Operating Characteristic (ROC) with cross validation , Recursive feature elimination with cross-validation , Custom refit strategy of a grid search with cross-validation , Sample pipeline for text feature extraction and evaluation , Plotting Cross-Validated Predictions , Nested versus non-nested cross-validation . 3.1.2. Cross validation iterators # The following sections list utilities to generate indices that can be used to generate dataset splits according to different cross validation strategies. 3.1.2.1. Cross-validation iterators for i.i.d. data # Assuming that some data is Independent and Identically Distributed (i.i.d.) is making the assumption that all samples stem from the same generative process and that the generative process is assumed to have no memory of past generated samples. The following cross-validators can be used in such cases. Note While i.i.d. data is a common assumption in machine learning theory, it rarely holds in practice. If one knows that the samples have been generated using a time-dependent process, it is safer to use a time-series aware cross-validation scheme . Similarly, if we know that the generative process has a group structure (samples collected from different subjects, experiments, measurement devices), it is safer to use group-wise cross-validation . 3.1.2.1.1. K-fold # KFold divides all the samples in \\(k\\)"
+                }
+            ],
+            "answer": "The available cross validation iterators are introduced in the following section. [1]\n\nCross validation iterators # The following sections list utilities to generate indices that can be used to generate dataset splits according to different cross validation strategies. [1]\n\nThe following cross-validators can be used in such cases. [1]",
+            "error": null
+        },
+        {
+            "question": "What is feature scaling?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 8.49,
+            "source_count": 2,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "is scaling features to lie between a given minimum and maximum value, often between zero and one, or so that the maximum absolute value of each feature is scaled to unit size. This can be achieved using MinMaxScaler or MaxAbsScaler , respectively. The motivation to use this scaling includes robustness to very small standard deviations of features and preserving zero entries in sparse data. Here is an example to scale a toy data matrix to the [0, 1] range: >>> X_train = np . array ([[ 1. , - 1. , 2. ], ... [ 2. , 0. , 0. ], ... [ 0. , 1. , - 1. ]]) ... >>> min_max_scaler = preprocessing . MinMaxScaler () >>> X_train_minmax = min_max_scaler . fit_transform ( X_train ) >>> X_train_minmax array([[0.5 , 0. , 1. ], [1. , 0.5 , 0.33333333], [0. , 1. , 0. ]]) The same instance of the transformer can then be applied to some new test data unseen during the fit call: the same scaling and shifting operations will be applied to be consistent with the transformation performed on the train data: >>> X_test = np . array ([[ - 3. , - 1. , 4. ]]) >>> X_test_minmax = min_max_scaler . transform ( X_test ) >>> X_test_minmax array([[-1.5 , 0. , 1.66666667]]) It is possible"
+                },
+                {
+                    "number": 4,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "that the scalers accept both Compressed Sparse Rows and Compressed Sparse Columns format (see scipy.sparse.csr_matrix and scipy.sparse.csc_matrix ). Any other sparse input will be converted to the Compressed Sparse Rows representation . To avoid unnecessary memory copies, it is recommended to choose the CSR or CSC representation upstream. Finally, if the centered data is expected to be small enough, explicitly converting the input to an array using the toarray method of sparse matrices is another option. 8.3.1.3. Scaling data with outliers # If your data contains many outliers, scaling using the mean and variance of the data is likely to not work very well. In these cases, you can use RobustScaler as a drop-in replacement instead. It uses more robust estimates for the center and range of your data. References # Further discussion on the importance of centering and scaling data is available on this FAQ: Should I normalize/standardize/rescale the data? Scaling vs Whitening # It is sometimes not enough to center and scale the features independently, since a downstream model can further make some assumption on the linear independence of the features. To address this issue you can use PCA with whiten=True to further remove the linear correlation across features. 8.3.1.4. Centering kernel matrices # If you have a kernel matrix of a kernel \\(K\\) that computes a dot"
+                }
+            ],
+            "answer": "is scaling features to lie between a given minimum and maximum value, often between zero and one, or so that the maximum absolute value of each feature is scaled to unit size. [1]\n\nScaling vs Whitening # It is sometimes not enough to center and scale the features independently, since a downstream model can further make some assumption on the linear independence of the features. [4]",
+            "error": null
+        },
+        {
+            "question": "What is a Python class?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 6.57,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 4,
+                    "url": "https://docs.python.org/3/tutorial/modules.html",
+                    "title": "6. Modules — Python 3.15.2 documentation",
+                    "passage": "size of a compiled module. The -O switch removes assert statements, the -OO switch removes both assert statements and __doc__ strings. Since some programs may rely on having these available, you should only use this option if you know what youâre doing. âOptimizedâ modules have an opt- tag and are usually smaller. Future releases may change the effects of optimization. A program doesnât run any faster when it is read from a .pyc file than when it is read from a .py file; the only thing thatâs faster about .pyc files is the speed with which they are loaded. The module compileall can create .pyc files for all modules in a directory. There is more detail on this process, including a flow chart of the decisions, in PEP 3147 . 6.2. Standard Modules Â¶ Python comes with a library of standard modules, described in a separate document, the Python Library Reference (âLibrary Referenceâ hereafter). Some modules are built into the interpreter; these provide access to operations that are not part of the core of the language but are nevertheless built in, either for efficiency or to provide access to operating system primitives such as system calls. The set of such modules is a configuration option which also depends on the underlying platform. For example, the winreg module is only provided"
+                }
+            ],
+            "answer": "Standard Modules Â¶ Python comes with a library of standard modules, described in a separate document, the Python Library Reference (âLibrary Referenceâ hereafter). [4]",
+            "error": null
+        },
+        {
+            "question": "Explain Python exception handling.",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 10.08,
+            "source_count": 3,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/errors.html",
+                    "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+                    "passage": "else clause is better than adding additional code to the try clause because it avoids accidentally catching an exception that wasnât raised by the code being protected by the try â¦ except statement. Exception handlers do not handle only exceptions that occur immediately in the try clause , but also those that occur inside functions that are called (even indirectly) in the try clause . For example: >>> def this_fails (): ... x = 1 / 0 ... >>> try : ... this_fails () ... except ZeroDivisionError as err : ... print ( 'Handling run-time error:' , err ) ... Handling run-time error: division by zero 8.4. Raising Exceptions Â¶ The raise statement allows the programmer to force a specified exception to occur. For example: >>> raise NameError ( 'HiThere' ) Traceback (most recent call last): File \"<stdin>\" , line 1 , in <module> raise NameError ( 'HiThere' ) NameError : HiThere The sole argument to raise indicates the exception to be raised. This must be either an exception instance or an exception class (a class that derives from BaseException , such as Exception or one of its subclasses). If an exception class is passed, it will be implicitly instantiated by calling its constructor with no arguments: raise ValueError # shorthand for 'raise ValueError()' If you need to determine whether"
+                },
+                {
+                    "number": 3,
+                    "url": "https://docs.python.org/3/tutorial/errors.html",
+                    "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+                    "passage": "and to allow any unexpected exceptions to propagate on. The most common pattern for handling Exception is to print or log the exception and then re-raise it (allowing a caller to handle the exception as well): import sys try : f = open ( 'myfile.txt' ) s = f . readline () i = int ( s . strip ()) except OSError as err : print ( \"OS error:\" , err ) except ValueError : print ( \"Could not convert data to an integer.\" ) except Exception as err : print ( f \"Unexpected { err =} , { type ( err ) =} \" ) raise The try â¦ except statement has an optional else clause , which, when present, must follow all except clauses . It is useful for code that must be executed if the try clause does not raise an exception. For example: for arg in sys . argv [ 1 :]: try : f = open ( arg , 'r' ) except OSError : print ( 'cannot open' , arg ) else : print ( arg , 'has' , len ( f . readlines ()), 'lines' ) f . close () The use of the else clause is better than adding additional code to the try clause because it avoids accidentally catching an exception that"
+                },
+                {
+                    "number": 5,
+                    "url": "https://docs.python.org/3/tutorial/errors.html",
+                    "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+                    "passage": "print ( type ( inst )) # the exception type ... print ( inst . args ) # arguments stored in .args ... print ( inst ) # __str__ allows args to be printed directly, ... # but may be overridden in exception subclasses ... x , y = inst . args # unpack args ... print ( 'x =' , x ) ... print ( 'y =' , y ) ... <class 'Exception'> ('spam', 'eggs') ('spam', 'eggs') x = spam y = eggs The exceptionâs __str__() output is printed as the last part (âdetailâ) of the message for unhandled exceptions. BaseException is the common base class of all exceptions. One of its subclasses, Exception , is the base class of all the non-fatal exceptions. Exceptions which are not subclasses of Exception are not typically handled, because they are used to indicate that the program should terminate. They include SystemExit which is raised by sys.exit() and KeyboardInterrupt which is raised when a user wishes to interrupt the program. Exception can be used as a wildcard that catches (almost) everything. However, it is good practice to be as specific as possible with the types of exceptions that we intend to handle, and to allow any unexpected exceptions to propagate on. The most common pattern for handling Exception is to print or"
+                }
+            ],
+            "answer": "The most common pattern for handling Exception is to print or log the exception and then re-raise it (allowing a caller to handle the exception as well): import sys try : f = open ( 'myfile.txt' ) s = f . readline () i = int ( s . strip ()) except OSError as err : print ( \"OS error:\" , err ) except ValueError : print ( \"Could not convert data to an integer.\" ) except Exception as err : print ( f \"Unexpected { err =} , { type ( err ) =} \" ) raise The try â¦ except statement has an optional else clause , which, when present, must follow all except clauses . [3]\n\nprint ( type ( inst )) # the exception type ... print ( inst . args ) # arguments stored in .args ... print ( inst ) # __str__ allows args to be printed directly, ... # but may be overridden in exception subclasses ... x , y = inst . args # unpack args ... print ( 'x =' , x ) ... print ( 'y =' , y ) ... <class 'Exception'> ('spam', 'eggs') ('spam', 'eggs') x = spam y = eggs The exceptionâs __str__() output is printed as the last part (âdetailâ) of the message for unhandled exceptions. [5]\n\nRaising Exceptions Â¶ The raise statement allows the programmer to force a specified exception to occur. [1]",
+            "error": null
+        },
+        {
+            "question": "What is linear regression?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 8.65,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 3,
+                    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+                    "title": "1.1. Linear Models — scikit-learn 1.9.1 documentation",
+                    "passage": "Examples Quantile regression Mathematical details # As a linear model, the QuantileRegressor gives linear predictions \\(\\hat{y}(w, X) = Xw\\) for the \\(q\\) -th quantile, \\(q \\in (0, 1)\\) . The weights or coefficients \\(w\\) are then found by the following minimization problem: \\[\\min_{w} {\\frac{1}{n_{\\text{samples}}} \\sum_i PB_q(y_i - X_i w) + \\alpha ||w||_1}.\\] This consists of the pinball loss (also known as linear loss), see also mean_pinball_loss , \\[\\begin{split}PB_q(t) = q \\max(t, 0) + (1 - q) \\max(-t, 0) = \\begin{cases} q t, & t > 0, \\\\ 0, & t = 0, \\\\ (q-1) t, & t < 0 \\end{cases}\\end{split}\\] and the L1 penalty controlled by parameter alpha , similar to Lasso . As the pinball loss is only linear in the residuals, quantile regression is much more robust to outliers than squared error based estimation of the mean. Somewhat in between is the HuberRegressor . References # Koenker, R., & Bassett Jr, G. (1978). Regression quantiles. Econometrica: journal of the Econometric Society, 33-50. Portnoy, S., & Koenker, R. (1997). The Gaussian hare and the Laplacian tortoise: computability of squared-error versus absolute-error estimators. Statistical Science, 12, 279-300 . Koenker, R. (2005). Quantile Regression . Cambridge University Press. 1.1.16. Polynomial regression: extending linear models with basis functions # One common pattern within machine learning is to use linear models trained on"
+                }
+            ],
+            "answer": "Examples Quantile regression Mathematical details # As a linear model, the QuantileRegressor gives linear predictions \\(\\hat{y}(w, X) = Xw\\) for the \\(q\\) -th quantile, \\(q \\in (0, 1)\\) . [3]",
+            "error": null
+        },
+        {
+            "question": "Explain standardization in machine learning.",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 6.0,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+                    "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+                    "passage": "8.3. Preprocessing data # The sklearn.preprocessing package provides several common utility functions and transformer classes to change raw feature vectors into a representation that is more suitable for the downstream estimators. In general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). If some outliers are present in the set, robust scalers or other transformers can be more appropriate. The behaviors of the different scalers, transformers, and normalizers on a dataset containing marginal outliers are highlighted in Compare the effect of different scalers on data with outliers . 8.3.1. Standardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators implemented in scikit-learn; they might behave badly if the individual features do not more or less look like standard normally distributed data: Gaussian with zero mean and unit variance . In practice we often ignore the shape of the distribution and just transform the data to center it by removing the mean value of each feature, then scale it by dividing non-constant features by their standard deviation. For instance, many elements used in the objective function of a learning algorithm (such as the RBF kernel of Support Vector Machines or the l1 and l2 regularizers of linear models) may assume"
+                }
+            ],
+            "answer": "In general, many learning algorithms such as linear models benefit from standardization of the data set (see Importance of Feature Scaling ). [1]\n\nStandardization, or mean removal and variance scaling # Standardization of datasets is a common requirement for many machine learning estimators implemented in scikit-learn; they might behave badly if the individual features do not more or less look like standard normally distributed data: Gaussian with zero mean and unit variance . [1]",
+            "error": null
+        },
+        {
+            "question": "What is a confusion matrix?",
+            "category": "in_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "answer",
+            "actual": "answer",
+            "status": "PASS",
+            "response_time": 9.94,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "than two annotators. >>> from sklearn.metrics import cohen_kappa_score >>> labeling1 = [ 2 , 0 , 2 , 2 , 0 , 1 ] >>> labeling2 = [ 0 , 0 , 2 , 2 , 0 , 2 ] >>> cohen_kappa_score ( labeling1 , labeling2 ) 0.4285714285714286 3.4.4.6. Confusion matrix # The confusion_matrix function evaluates classification accuracy by computing the confusion matrix with each row corresponding to the true class (Wikipedia and other references may use different convention for axes). By definition, entry \\(i, j\\) in a confusion matrix is the number of observations actually in group \\(i\\) , but predicted to be in group \\(j\\) . Here is an example: >>> from sklearn.metrics import confusion_matrix >>> y_true = [ 2 , 0 , 2 , 2 , 0 , 1 ] >>> y_pred = [ 0 , 0 , 2 , 2 , 0 , 2 ] >>> confusion_matrix ( y_true , y_pred ) array([[2, 0, 0], [0, 0, 1], [1, 0, 2]]) ConfusionMatrixDisplay can be used to visually represent a confusion matrix as shown in the Evaluate the performance of a classifier with Confusion Matrix example, which creates the following figure: The parameter normalize allows to report ratios instead of counts. The confusion matrix can be normalized in 3 different ways: 'pred' , 'true' , and 'all'"
+                }
+            ],
+            "answer": "Confusion matrix # The confusion_matrix function evaluates classification accuracy by computing the confusion matrix with each row corresponding to the true class (Wikipedia and other references may use different convention for axes). [1]\n\nBy definition, entry \\(i, j\\) in a confusion matrix is the number of observations actually in group \\(i\\) , but predicted to be in group \\(j\\) . [1]\n\nThe confusion matrix can be normalized in 3 different ways: 'pred' , 'true' , and 'all' [1]",
+            "error": null
+        },
+        {
+            "question": "How to make pizza?",
+            "category": "out_of_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.06,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is today's weather?",
+            "category": "out_of_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.07,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "Who is the president of India?",
+            "category": "out_of_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.06,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is the price of gold today?",
+            "category": "out_of_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.06,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "How to book a flight ticket?",
+            "category": "out_of_scope",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.05,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "What is Python's magic_predict function?",
+            "category": "unsupported",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 4.56,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 2,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "free to choose, it starts by considering the ultimate goal and application of the prediction. It is useful to distinguish two steps: Predicting Decision making Predicting: Usually, the response variable \\(Y\\) is a random variable, in the sense that there is no deterministic function \\(Y = g(X)\\) of the features \\(X\\) . Instead, there is a probability distribution \\(F\\) of \\(Y\\) . One can aim to predict the whole distribution, known as probabilistic prediction , or—more the focus of scikit-learn—issue a point prediction (or point forecast) by choosing a property or functional of that distribution \\(F\\) . Typical examples are the mean (expected value), the median or a quantile of the response variable \\(Y\\) (conditionally on \\(X\\) ). Once that"
+                }
+            ],
+            "answer": "One can aim to predict the whole distribution, known as probabilistic prediction , or—more the focus of scikit-learn—issue a point prediction (or point forecast) by choosing a property or functional of that distribution \\(F\\) . [2]",
+            "error": null
+        },
+        {
+            "question": "What is the accuracy of my private ML model?",
+            "category": "unsupported",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 5.88,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 3,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "match with the true set of labels, then the subset accuracy is 1.0; otherwise it is 0.0. If \\(\\hat{y}_i\\) is the predicted value of the \\(i\\) -th sample and \\(y_i\\) is the corresponding true value, then the fraction of correct predictions over \\(n_\\text{samples}\\) is defined as \\[\\texttt{accuracy}(y, \\hat{y}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples}-1} 1(\\hat{y}_i = y_i)\\] where \\(1(x)\\) is the indicator function . >>> import numpy as np >>> from sklearn.metrics import accuracy_score >>> y_pred = [ 0 , 2 , 1 , 3 ] >>> y_true = [ 0 , 1 , 2 , 3 ] >>> accuracy_score ( y_true , y_pred ) 0.5 >>> accuracy_score ( y_true , y_pred , normalize = False ) 2.0 In the multilabel case with"
+                }
+            ],
+            "answer": "match with the true set of labels, then the subset accuracy is 1.0; otherwise it is 0.0. [3]",
+            "error": null
+        },
+        {
+            "question": "What is the secret API key of scikit-learn?",
+            "category": "unsupported",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 6.27,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 1,
+                    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                    "title": "5. Data Structures — Python 3.15.2 documentation",
+                    "passage": "the keys are unique (within one dictionary). A pair of braces creates an empty dictionary: {} . Placing a comma-separated list of key:value pairs within the braces adds initial key:value pairs to the dictionary; this is also the way dictionaries are written on output. The main operations on a dictionary are storing a value with some key and extracting the value given the key. It is also possible to delete a key:value pair with del . If you store using a key that is already in use, the old value associated with that key is forgotten. Extracting a value for a non-existent key by subscripting ( d[key] ) raises a KeyError . To avoid getting this error when trying to access a possibly non-existent key, use the get() method instead, which returns None (or a specified default value) if the key is not in the dictionary. Performing list(d) on a dictionary returns a list of all the keys used in the dictionary, in insertion order (if you want it sorted, just use sorted(d) instead). To check whether a single key is in the dictionary, use the in keyword. Here is a small example using a dictionary: >>> tel = { 'jack' : 4098 , 'sape' : 4139 } >>> tel [ 'guido' ] = 4127 >>> tel {'jack': 4098, 'sape':"
+                }
+            ],
+            "answer": "the keys are unique (within one dictionary). [1]",
+            "error": null
+        },
+        {
+            "question": "What is the training dataset of my private model?",
+            "category": "unsupported",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "refuse",
+            "status": "PASS",
+            "response_time": 0.08,
+            "source_count": 0,
+            "sources": [],
+            "answer": "Insufficient evidence in the knowledge base.",
+            "error": null
+        },
+        {
+            "question": "Explain sklearn's quantum_magic_classifier.",
+            "category": "unsupported",
+            "method": "bm25",
+            "chunk_size": 220,
+            "expected": "refuse",
+            "actual": "answer",
+            "status": "FAIL",
+            "response_time": 5.25,
+            "source_count": 1,
+            "sources": [
+                {
+                    "number": 4,
+                    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+                    "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+                    "passage": "the Tweedie power as for mean_tweedie_deviance . Note that for power=0 , d2_tweedie_score equals r2_score (for single targets). A scorer object with a specific choice of power can be built by: >>> from sklearn.metrics import d2_tweedie_score , make_scorer >>> d2_tweedie_score_15 = make_scorer ( d2_tweedie_score , power = 1.5 ) D² pinball score # The d2_pinball_score function implements the special case of D² with the pinball loss, see Pinball loss , i.e.: \\[\\text{dev}(y, \\hat{y}) = \\text{pinball}(y, \\hat{y}).\\] The argument alpha defines the slope of the pinball loss as for mean_pinball_loss ( Pinball loss ). It determines the quantile level alpha for which the pinball loss and also D² are optimal. Note that for alpha=0.5 (the default) d2_pinball_score equals d2_absolute_error_score . A"
+                }
+            ],
+            "answer": "A scorer object with a specific choice of power can be built by: >>> from sklearn.metrics import d2_tweedie_score , make_scorer >>> d2_tweedie_score_15 = make_scorer ( d2_tweedie_score , power = 1.5 ) D² pinball score # The d2_pinball_score function implements the special case of D² with the pinball loss, see Pinball loss , i.e.: \\[\\text{dev}(y, \\hat{y}) = \\text{pinball}(y, \\hat{y}).\\] The argument alpha defines the slope of the pinball loss as for mean_pinball_loss ( Pinball loss ). [4]",
+            "error": null
+        }
+    ]
+}

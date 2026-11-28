@@ -1,0 +1,156 @@
+{
+  "pairs": [
+    {
+      "a": "What is Python inheritance?",
+      "b": "Explain inheritance in Python.",
+      "label": 1,
+      "score": 0.8945853446479333,
+      "guard": false,
+      "seconds": 45.09135800000513
+    },
+    {
+      "a": "What is a Python list?",
+      "b": "Define a Python list.",
+      "label": 1,
+      "score": 0.9196357300480533,
+      "guard": false,
+      "seconds": 1.7925688000032096
+    },
+    {
+      "a": "What is logistic regression?",
+      "b": "Define logistic regression.",
+      "label": 1,
+      "score": 0.9429146220927085,
+      "guard": true,
+      "seconds": 0.8260651999953552
+    },
+    {
+      "a": "What is cross-validation?",
+      "b": "Explain cross-validation.",
+      "label": 1,
+      "score": 0.9056864871047137,
+      "guard": false,
+      "seconds": 0.8659488000048441
+    },
+    {
+      "a": "What is a tuple?",
+      "b": "Define a tuple.",
+      "label": 1,
+      "score": 0.9448602392731833,
+      "guard": false,
+      "seconds": 0.7639984000052209
+    },
+    {
+      "a": "What is supervised learning?",
+      "b": "What is unsupervised learning?",
+      "label": 0,
+      "score": 0.6177645998679016,
+      "guard": false,
+      "seconds": 1.108866599999601
+    },
+    {
+      "a": "How do I append to a list?",
+      "b": "How do I remove from a list?",
+      "label": 0,
+      "score": 0.509430723191471,
+      "guard": false,
+      "seconds": 1.1219587000014144
+    },
+    {
+      "a": "What is Python 2?",
+      "b": "What is Python 3?",
+      "label": 0,
+      "score": 0.7648411064039502,
+      "guard": false,
+      "seconds": 1.0082552999956533
+    },
+    {
+      "a": "What is precision?",
+      "b": "What is recall?",
+      "label": 0,
+      "score": 0.2991870757429908,
+      "guard": false,
+      "seconds": 0.7788139999975101
+    },
+    {
+      "a": "How do I enable scaling?",
+      "b": "How do I disable scaling?",
+      "label": 0,
+      "score": 0.8634540329260139,
+      "guard": false,
+      "seconds": 1.0522024999954738
+    }
+  ],
+  "results": [
+    {
+      "threshold": 0.8,
+      "guarded": false,
+      "true_hits": 5,
+      "false_hits": 1,
+      "missed_equivalents": 0
+    },
+    {
+      "threshold": 0.8,
+      "guarded": true,
+      "true_hits": 1,
+      "false_hits": 0,
+      "missed_equivalents": 4
+    },
+    {
+      "threshold": 0.85,
+      "guarded": false,
+      "true_hits": 5,
+      "false_hits": 1,
+      "missed_equivalents": 0
+    },
+    {
+      "threshold": 0.85,
+      "guarded": true,
+      "true_hits": 1,
+      "false_hits": 0,
+      "missed_equivalents": 4
+    },
+    {
+      "threshold": 0.9,
+      "guarded": false,
+      "true_hits": 4,
+      "false_hits": 0,
+      "missed_equivalents": 1
+    },
+    {
+      "threshold": 0.9,
+      "guarded": true,
+      "true_hits": 1,
+      "false_hits": 0,
+      "missed_equivalents": 4
+    },
+    {
+      "threshold": 0.95,
+      "guarded": false,
+      "true_hits": 0,
+      "false_hits": 0,
+      "missed_equivalents": 5
+    },
+    {
+      "threshold": 0.95,
+      "guarded": true,
+      "true_hits": 0,
+      "false_hits": 0,
+      "missed_equivalents": 5
+    },
+    {
+      "threshold": 0.97,
+      "guarded": false,
+      "true_hits": 0,
+      "false_hits": 0,
+      "missed_equivalents": 5
+    },
+    {
+      "threshold": 0.97,
+      "guarded": true,
+      "true_hits": 0,
+      "false_hits": 0,
+      "missed_equivalents": 5
+    }
+  ]
+}

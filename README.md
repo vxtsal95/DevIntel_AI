@@ -263,4 +263,3 @@ Record the exact downloaded model revisions, llama.cpp build and package version
 
 The knowledge base covers selected documentation, not arbitrary technical or private information. Small local models can select irrelevant evidence or produce malformed structured output. Similarity alone does not establish answerability or query equivalence. The classifier and cache require further validation; evaluation scores are dataset-dependent. Rebuilding against changing documentation can alter results.
 
-ChatGPT was used to assist with implementation, debugging, evaluation scripts and documentation. Experimental measurements must come from actual executions; human review must be performed independently. See `docs/` for requirements, execution plan, technical design, diagrams and the final experiment report when available.
